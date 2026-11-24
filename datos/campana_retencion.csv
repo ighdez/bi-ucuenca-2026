@@ -1,0 +1,2001 @@
+id_socio,agencia,segmento,edad,antiguedad_anios,saldo_ahorro_abr26,grupo,acepta_oferta,fuga_6m
+S03412,Cuenca Centro,Digitales jóvenes,19,0.5,1831.7,tratamiento,0,0
+S05433,Cuenca Centro,Socios pasivos,30,2.1,92.76,control,0,0
+S00679,Cuenca Centro,Ahorristas tradicionales,61,11.7,1467.67,tratamiento,0,0
+S06108,Macas,Socios pasivos,33,12.2,33.67,control,0,1
+S06155,Machala,Socios pasivos,29,6.5,108.98,control,0,1
+S05248,Cuenca Centro,Socios pasivos,35,10.2,118.39,control,0,0
+S05276,Cuenca Centro,Ahorristas tradicionales,64,18.5,1625.14,control,0,0
+S01604,Cuenca Centro,Socios pasivos,49,5.4,36.61,control,0,0
+S02804,Gualaceo,Ahorristas tradicionales,65,14.6,3177.34,control,0,0
+S02443,Cañar,Socios pasivos,41,5.6,74.0,control,0,0
+S06072,Loja,Digitales jóvenes,19,0.5,501.89,control,0,1
+S01090,Gualaceo,Socios pasivos,30,6.4,117.14,control,0,0
+S00920,Cañar,Socios pasivos,44,2.9,219.78,tratamiento,0,0
+S05394,Cañar,Ahorristas tradicionales,76,16.5,3300.88,control,0,0
+S04074,Gualaceo,Socios pasivos,34,4.0,74.98,tratamiento,1,0
+S01642,Azogues,Ahorristas tradicionales,36,8.5,13842.44,control,0,0
+S04151,Cuenca Totoracocha,Digitales jóvenes,19,0.5,1194.32,control,0,0
+S01917,Azogues,Ahorristas tradicionales,60,2.9,13422.3,control,0,0
+S01977,Azogues,Socios pasivos,38,1.4,110.2,control,0,0
+S01713,Macas,Digitales jóvenes,26,2.1,1399.23,tratamiento,1,0
+S05460,Machala,Socios pasivos,55,5.4,64.36,control,0,0
+S04755,Loja,Digitales jóvenes,45,1.9,1590.35,control,0,0
+S03058,Azogues,Microempresarios con crédito,37,9.1,2080.47,tratamiento,0,0
+S01245,Cuenca Centro,Socios pasivos,32,4.6,157.44,control,0,0
+S03097,Azogues,Digitales jóvenes,25,2.9,187.85,control,0,0
+S04573,Cuenca Centro,Ahorristas tradicionales,62,12.3,2601.12,tratamiento,1,0
+S03517,Cuenca Centro,Socios pasivos,43,0.5,48.32,control,0,0
+S00467,Machala,Digitales jóvenes,36,1.4,2139.15,control,0,0
+S00986,Loja,Socios pasivos,40,3.1,155.3,tratamiento,0,0
+S06219,Cuenca Centro,Socios pasivos,43,6.1,534.11,control,0,1
+S01015,Cuenca Centro,Digitales jóvenes,34,2.6,2379.55,tratamiento,0,0
+S06347,Cuenca Centro,Socios pasivos,44,2.4,103.73,tratamiento,0,1
+S06186,Cañar,Digitales jóvenes,33,0.4,348.9,control,0,1
+S04883,Gualaceo,Socios pasivos,32,7.5,133.41,tratamiento,0,0
+S06307,Cañar,Socios pasivos,31,4.9,117.29,tratamiento,0,1
+S01918,Loja,Ahorristas tradicionales,59,24.0,8053.1,tratamiento,0,0
+S05353,Cuenca Totoracocha,Socios pasivos,42,8.0,77.11,tratamiento,1,0
+S05230,Azogues,Digitales jóvenes,25,3.7,3417.22,control,0,0
+S04922,Loja,Socios pasivos,32,5.2,469.15,tratamiento,0,0
+S05859,Machala,Socios pasivos,41,4.4,82.21,control,0,0
+S06160,Cuenca Centro,Socios pasivos,51,6.5,505.66,control,0,1
+S04771,Machala,Socios pasivos,19,0.5,128.45,tratamiento,0,0
+S02322,Loja,Ahorristas tradicionales,53,5.2,5147.69,tratamiento,0,0
+S02132,Cuenca Centro,Socios pasivos,24,2.7,64.99,control,0,0
+S05379,Machala,Microempresarios con crédito,43,4.1,1738.77,control,0,0
+S03524,Machala,Ahorristas tradicionales,52,6.2,8082.7,control,0,0
+S02624,Cañar,Digitales jóvenes,39,2.4,266.14,tratamiento,0,0
+S01901,Cuenca Totoracocha,Microempresarios con crédito,49,3.6,12291.91,tratamiento,1,0
+S02164,Machala,Ahorristas tradicionales,48,15.0,8419.19,control,0,0
+S06085,Azogues,Digitales jóvenes,19,0.5,1694.73,tratamiento,0,1
+S00905,Cuenca Totoracocha,Microempresarios con crédito,66,6.6,7474.14,control,0,0
+S01626,Gualaceo,Microempresarios con crédito,46,4.6,767.77,control,0,0
+S02833,Azogues,Socios pasivos,47,6.3,276.57,control,0,0
+S02105,Machala,Ahorristas tradicionales,51,20.1,5554.23,control,0,0
+S02878,Cuenca Centro,Socios pasivos,32,3.2,377.97,control,0,0
+S00122,Cuenca Centro,Socios pasivos,26,3.3,316.21,tratamiento,1,0
+S01130,Loja,Digitales jóvenes,39,4.9,516.29,control,0,0
+S06054,Azogues,Socios pasivos,37,5.5,108.92,tratamiento,0,1
+S00780,Machala,Socios pasivos,57,5.1,84.99,control,0,0
+S03319,Machala,Socios pasivos,34,4.0,121.13,control,0,0
+S02654,Cañar,Digitales jóvenes,29,2.3,196.45,control,0,0
+S05563,Machala,Digitales jóvenes,38,3.3,369.07,tratamiento,0,0
+S03967,Cuenca Totoracocha,Socios pasivos,27,1.4,25.76,control,0,0
+S04566,Machala,Ahorristas tradicionales,78,7.0,2073.56,control,0,0
+S05009,Gualaceo,Digitales jóvenes,27,5.1,3537.66,control,0,0
+S05127,Cuenca Centro,Socios pasivos,44,5.1,61.76,control,0,0
+S00972,Cuenca Totoracocha,Socios pasivos,51,5.3,398.33,control,0,0
+S04913,Cuenca Totoracocha,Digitales jóvenes,37,3.1,596.86,tratamiento,0,0
+S02367,Loja,Ahorristas tradicionales,64,6.7,4402.89,control,0,0
+S04484,Machala,Digitales jóvenes,21,0.8,2673.2,tratamiento,0,0
+S04213,Cañar,Ahorristas tradicionales,32,5.7,3006.78,tratamiento,1,0
+S05936,Cuenca Centro,Digitales jóvenes,46,0.2,170.66,control,0,0
+S04119,Cuenca Totoracocha,Socios pasivos,23,4.5,170.37,control,0,0
+S05650,Cañar,Digitales jóvenes,30,0.6,635.58,tratamiento,0,0
+S02540,Cuenca Centro,Socios pasivos,24,3.0,110.77,tratamiento,1,0
+S06381,Cuenca Centro,Socios pasivos,38,5.6,88.57,control,0,1
+S06175,Loja,Ahorristas tradicionales,59,18.3,4433.52,control,0,1
+S02487,Gualaceo,Ahorristas tradicionales,43,10.1,10648.1,tratamiento,1,0
+S04039,Cañar,Digitales jóvenes,43,0.6,1947.84,tratamiento,1,0
+S02159,Loja,Digitales jóvenes,44,5.6,2231.78,tratamiento,1,0
+S06053,Cañar,Socios pasivos,39,5.4,102.47,control,0,1
+S06116,Loja,Ahorristas tradicionales,77,15.0,3329.91,control,0,1
+S05474,Gualaceo,Ahorristas tradicionales,50,16.8,4624.72,control,0,0
+S01899,Cuenca Totoracocha,Socios pasivos,53,2.3,588.17,control,0,0
+S05678,Machala,Socios pasivos,48,3.3,134.82,control,0,0
+S02701,Azogues,Socios pasivos,48,3.8,25.42,control,0,0
+S00946,Machala,Microempresarios con crédito,76,14.7,4780.56,tratamiento,0,0
+S05619,Cuenca Centro,Digitales jóvenes,35,2.3,580.09,control,0,0
+S04149,Loja,Socios pasivos,36,4.2,48.1,tratamiento,1,0
+S02220,Machala,Ahorristas tradicionales,51,11.2,27920.87,control,0,0
+S06199,Cañar,Ahorristas tradicionales,71,20.3,8407.07,control,0,1
+S01111,Cañar,Socios pasivos,47,4.6,110.21,control,0,0
+S06365,Machala,Digitales jóvenes,19,0.5,213.59,tratamiento,0,1
+S02829,Cuenca Centro,Digitales jóvenes,30,2.5,2229.47,tratamiento,1,0
+S04455,Machala,Microempresarios con crédito,30,3.9,2709.27,tratamiento,0,0
+S04001,Cuenca Totoracocha,Socios pasivos,31,7.0,173.23,control,0,0
+S02295,Cuenca Totoracocha,Digitales jóvenes,42,1.8,940.18,tratamiento,0,0
+S04645,Gualaceo,Ahorristas tradicionales,44,3.1,5285.55,control,0,0
+S06247,Cuenca Centro,Socios pasivos,47,2.8,117.02,tratamiento,0,1
+S00955,Loja,Digitales jóvenes,34,3.6,444.57,tratamiento,1,0
+S00139,Gualaceo,Digitales jóvenes,33,5.3,356.72,control,0,0
+S00824,Loja,Socios pasivos,28,5.1,736.75,tratamiento,0,0
+S03686,Macas,Microempresarios con crédito,33,3.7,1521.85,control,0,0
+S06233,Loja,Digitales jóvenes,45,2.2,1752.87,control,0,1
+S00424,Machala,Socios pasivos,45,1.2,142.49,control,0,0
+S04649,Cuenca Centro,Digitales jóvenes,32,2.2,1442.08,control,0,0
+S01024,Azogues,Digitales jóvenes,28,2.6,294.71,tratamiento,1,0
+S04939,Azogues,Ahorristas tradicionales,51,10.3,2416.07,tratamiento,0,0
+S00847,Azogues,Digitales jóvenes,33,3.0,657.41,control,0,0
+S03449,Azogues,Ahorristas tradicionales,72,16.3,37297.07,control,0,0
+S06050,Machala,Digitales jóvenes,33,4.5,1404.67,control,0,1
+S05836,Cuenca Centro,Digitales jóvenes,19,0.5,1844.03,tratamiento,1,0
+S03447,Machala,Ahorristas tradicionales,56,10.1,2398.61,tratamiento,0,0
+S00817,Machala,Socios pasivos,56,10.0,35.71,control,0,0
+S05929,Cuenca Totoracocha,Microempresarios con crédito,65,8.3,2237.54,tratamiento,1,0
+S05402,Cañar,Socios pasivos,39,4.8,55.57,control,0,0
+S03971,Loja,Digitales jóvenes,38,1.2,1492.85,control,0,0
+S04482,Machala,Digitales jóvenes,32,3.8,10834.02,tratamiento,1,0
+S02853,Azogues,Digitales jóvenes,19,0.5,5198.84,tratamiento,0,0
+S04610,Loja,Socios pasivos,54,8.1,80.69,control,0,0
+S01101,Cuenca Totoracocha,Digitales jóvenes,25,5.1,1184.8,control,0,0
+S01739,Machala,Ahorristas tradicionales,58,18.4,3070.27,control,0,0
+S03556,Machala,Socios pasivos,43,5.9,67.85,tratamiento,0,0
+S06176,Cuenca Centro,Socios pasivos,45,4.0,217.38,control,0,1
+S03422,Cuenca Centro,Socios pasivos,36,14.7,255.58,control,0,0
+S01618,Macas,Socios pasivos,41,5.5,575.59,tratamiento,1,0
+S01557,Gualaceo,Ahorristas tradicionales,62,23.7,1885.8,tratamiento,0,0
+S02739,Loja,Digitales jóvenes,33,2.9,637.93,tratamiento,0,0
+S00177,Cañar,Socios pasivos,36,5.0,277.21,control,0,0
+S00546,Cuenca Totoracocha,Digitales jóvenes,21,1.9,351.88,control,0,0
+S01863,Loja,Digitales jóvenes,20,1.5,1498.13,control,0,0
+S05274,Cuenca Centro,Ahorristas tradicionales,58,2.7,4335.97,control,0,0
+S05322,Machala,Socios pasivos,22,3.5,500.94,tratamiento,0,0
+S05307,Machala,Socios pasivos,39,3.8,116.88,tratamiento,0,0
+S06027,Cuenca Totoracocha,Socios pasivos,45,3.1,347.9,tratamiento,0,1
+S04793,Machala,Socios pasivos,44,1.1,53.41,tratamiento,0,0
+S03089,Machala,Microempresarios con crédito,52,1.9,1105.16,control,0,0
+S01504,Cuenca Centro,Socios pasivos,36,1.0,79.19,tratamiento,0,0
+S06357,Cuenca Centro,Digitales jóvenes,22,3.5,2641.51,tratamiento,0,1
+S05871,Loja,Microempresarios con crédito,65,6.9,2671.32,control,0,0
+S04760,Macas,Digitales jóvenes,33,2.3,4076.55,control,0,0
+S02000,Cuenca Centro,Socios pasivos,47,3.0,98.84,tratamiento,0,0
+S00507,Machala,Digitales jóvenes,28,3.7,940.98,control,0,0
+S00417,Macas,Socios pasivos,32,5.3,103.73,control,0,0
+S04674,Cañar,Digitales jóvenes,31,2.2,280.61,tratamiento,0,0
+S01408,Macas,Microempresarios con crédito,56,7.4,4992.97,control,0,0
+S04178,Gualaceo,Ahorristas tradicionales,64,19.9,2849.34,tratamiento,1,0
+S05494,Cuenca Totoracocha,Socios pasivos,31,3.1,283.76,tratamiento,1,0
+S01274,Cuenca Totoracocha,Digitales jóvenes,19,0.5,4476.28,control,0,0
+S04797,Cuenca Centro,Digitales jóvenes,46,1.3,1368.55,tratamiento,1,0
+S05119,Cuenca Totoracocha,Socios pasivos,42,3.8,64.59,control,0,0
+S05038,Azogues,Socios pasivos,36,3.9,115.44,control,0,0
+S03471,Machala,Socios pasivos,47,4.6,34.91,control,0,0
+S05530,Gualaceo,Digitales jóvenes,34,3.1,555.78,tratamiento,0,0
+S00401,Machala,Ahorristas tradicionales,65,25.1,3606.66,tratamiento,1,0
+S01652,Gualaceo,Socios pasivos,23,4.5,308.26,control,0,0
+S01307,Cuenca Totoracocha,Digitales jóvenes,43,1.5,921.17,control,0,0
+S00487,Azogues,Ahorristas tradicionales,54,11.7,2641.44,tratamiento,1,0
+S00116,Cuenca Centro,Ahorristas tradicionales,60,14.9,30838.62,control,0,0
+S04981,Machala,Socios pasivos,43,1.0,125.3,control,0,0
+S05401,Gualaceo,Ahorristas tradicionales,71,6.7,8770.46,tratamiento,1,0
+S01131,Cuenca Totoracocha,Socios pasivos,41,2.3,304.57,tratamiento,1,0
+S03040,Loja,Socios pasivos,36,2.8,299.9,control,0,0
+S03662,Gualaceo,Digitales jóvenes,35,4.1,2056.62,control,0,0
+S05941,Gualaceo,Socios pasivos,52,6.0,42.75,tratamiento,1,0
+S04316,Cuenca Centro,Digitales jóvenes,22,0.7,695.24,tratamiento,0,0
+S04536,Machala,Socios pasivos,34,1.5,285.22,tratamiento,1,0
+S06084,Azogues,Digitales jóvenes,20,1.5,179.13,tratamiento,0,1
+S06224,Cuenca Totoracocha,Socios pasivos,40,6.7,38.88,control,0,1
+S05490,Cañar,Socios pasivos,45,3.0,65.96,control,0,0
+S04109,Machala,Microempresarios con crédito,65,7.8,9220.87,control,0,0
+S01128,Machala,Socios pasivos,45,2.8,228.68,tratamiento,0,0
+S04929,Cuenca Centro,Socios pasivos,47,9.5,107.1,control,0,0
+S04623,Cuenca Centro,Socios pasivos,38,4.0,55.99,tratamiento,0,0
+S06110,Cuenca Centro,Socios pasivos,37,9.1,76.1,control,0,1
+S01224,Machala,Digitales jóvenes,38,2.2,785.34,control,0,0
+S01393,Loja,Ahorristas tradicionales,79,12.7,3366.47,tratamiento,1,0
+S00138,Cuenca Centro,Socios pasivos,31,11.0,34.39,control,0,0
+S03548,Cuenca Centro,Digitales jóvenes,31,5.2,803.99,control,0,0
+S03317,Macas,Socios pasivos,31,4.2,125.73,tratamiento,0,0
+S04463,Machala,Ahorristas tradicionales,50,20.8,28986.47,tratamiento,1,0
+S05993,Gualaceo,Socios pasivos,29,4.0,45.03,control,0,0
+S06109,Cuenca Totoracocha,Socios pasivos,40,3.5,185.11,tratamiento,1,1
+S03367,Cuenca Totoracocha,Ahorristas tradicionales,43,19.1,18795.84,tratamiento,0,0
+S02300,Loja,Microempresarios con crédito,64,6.0,3476.33,control,0,0
+S03703,Cuenca Totoracocha,Digitales jóvenes,19,0.5,661.96,tratamiento,1,0
+S02279,Loja,Socios pasivos,46,2.5,63.94,control,0,0
+S02218,Gualaceo,Socios pasivos,40,7.7,139.71,tratamiento,0,0
+S06038,Machala,Digitales jóvenes,26,2.3,642.08,tratamiento,0,1
+S05434,Machala,Ahorristas tradicionales,68,15.5,3740.16,tratamiento,0,0
+S06375,Cuenca Totoracocha,Digitales jóvenes,25,2.9,682.58,control,0,1
+S02815,Cuenca Centro,Digitales jóvenes,43,2.8,185.27,tratamiento,0,0
+S02785,Cuenca Centro,Digitales jóvenes,31,1.2,918.6,tratamiento,1,0
+S06355,Machala,Socios pasivos,43,4.3,37.69,control,0,1
+S04298,Cuenca Totoracocha,Digitales jóvenes,43,2.7,183.38,control,0,0
+S00867,Machala,Socios pasivos,30,2.5,194.48,tratamiento,0,0
+S01534,Gualaceo,Ahorristas tradicionales,64,14.2,2725.09,tratamiento,0,0
+S03649,Machala,Socios pasivos,40,1.7,84.43,tratamiento,0,0
+S04292,Macas,Socios pasivos,29,7.7,56.84,tratamiento,0,0
+S03663,Loja,Ahorristas tradicionales,48,28.0,1858.8,control,0,0
+S00971,Cuenca Centro,Digitales jóvenes,28,0.2,392.54,control,0,0
+S03572,Loja,Socios pasivos,54,2.9,101.31,control,0,0
+S06229,Cuenca Totoracocha,Microempresarios con crédito,52,6.6,2500.13,tratamiento,0,1
+S00765,Machala,Socios pasivos,42,4.2,82.9,tratamiento,0,0
+S04289,Cañar,Socios pasivos,26,4.4,557.26,tratamiento,1,0
+S06195,Cuenca Centro,Digitales jóvenes,35,2.4,507.02,control,0,1
+S00937,Cañar,Digitales jóvenes,27,2.5,1488.43,control,0,0
+S04657,Machala,Ahorristas tradicionales,54,15.8,28395.79,tratamiento,0,0
+S05727,Cañar,Digitales jóvenes,26,2.6,188.85,tratamiento,0,0
+S04781,Machala,Socios pasivos,36,4.3,165.24,tratamiento,0,0
+S01502,Macas,Microempresarios con crédito,40,1.1,1451.98,tratamiento,0,0
+S01258,Cuenca Centro,Digitales jóvenes,50,2.9,346.24,tratamiento,1,0
+S04546,Loja,Ahorristas tradicionales,73,17.8,8917.01,control,0,0
+S05275,Cuenca Centro,Socios pasivos,39,4.6,86.89,tratamiento,0,0
+S04118,Cuenca Centro,Ahorristas tradicionales,57,6.5,5113.2,tratamiento,1,0
+S06379,Cuenca Centro,Microempresarios con crédito,47,3.8,146.22,tratamiento,0,1
+S06276,Cuenca Centro,Digitales jóvenes,38,0.8,1351.16,tratamiento,0,1
+S01032,Cuenca Totoracocha,Microempresarios con crédito,33,1.4,1828.96,tratamiento,1,0
+S06132,Machala,Microempresarios con crédito,37,9.1,977.1,tratamiento,0,1
+S06312,Loja,Socios pasivos,34,2.8,285.67,control,0,1
+S06042,Machala,Ahorristas tradicionales,31,7.8,1752.93,control,0,1
+S03237,Cuenca Totoracocha,Digitales jóvenes,50,0.5,460.05,tratamiento,1,0
+S05350,Cuenca Centro,Microempresarios con crédito,42,15.0,1110.46,control,0,0
+S05744,Macas,Socios pasivos,36,3.1,37.01,tratamiento,1,0
+S06154,Macas,Digitales jóvenes,23,0.3,788.5,tratamiento,0,1
+S05911,Machala,Digitales jóvenes,19,0.5,263.51,tratamiento,0,0
+S02937,Macas,Socios pasivos,57,5.1,69.13,control,0,0
+S04034,Cuenca Totoracocha,Digitales jóvenes,37,0.6,255.17,tratamiento,0,0
+S00393,Cuenca Centro,Microempresarios con crédito,43,1.8,1046.66,control,0,0
+S06196,Cañar,Digitales jóvenes,34,2.6,2461.47,control,0,1
+S03245,Machala,Digitales jóvenes,24,0.9,906.62,control,0,0
+S00910,Cuenca Centro,Socios pasivos,29,6.2,47.94,tratamiento,0,0
+S01411,Cañar,Microempresarios con crédito,78,3.2,1301.89,control,0,0
+S00321,Cuenca Centro,Socios pasivos,46,3.0,213.12,tratamiento,0,0
+S06181,Cuenca Totoracocha,Digitales jóvenes,32,2.7,493.1,tratamiento,0,1
+S00042,Cañar,Digitales jóvenes,30,1.5,1178.97,tratamiento,1,0
+S00336,Cuenca Centro,Digitales jóvenes,29,1.2,1235.4,tratamiento,0,0
+S00712,Loja,Socios pasivos,42,2.0,184.91,tratamiento,1,0
+S02609,Macas,Digitales jóvenes,34,3.3,998.01,control,0,0
+S02385,Cuenca Centro,Ahorristas tradicionales,58,12.1,4963.24,control,0,0
+S04105,Loja,Microempresarios con crédito,58,4.4,1120.12,tratamiento,0,0
+S05625,Machala,Microempresarios con crédito,50,6.6,1869.4,control,0,0
+S01614,Cuenca Totoracocha,Socios pasivos,45,2.4,111.99,control,0,0
+S06266,Cuenca Totoracocha,Digitales jóvenes,33,1.5,4441.2,tratamiento,0,1
+S05207,Gualaceo,Ahorristas tradicionales,40,10.6,8948.89,control,0,0
+S06075,Loja,Ahorristas tradicionales,47,21.8,1445.23,control,0,1
+S05837,Machala,Ahorristas tradicionales,53,6.7,10119.15,tratamiento,1,0
+S06269,Machala,Socios pasivos,32,5.7,136.28,tratamiento,1,1
+S00437,Macas,Socios pasivos,34,0.9,80.32,tratamiento,0,0
+S04930,Gualaceo,Socios pasivos,47,0.9,111.85,tratamiento,1,0
+S02725,Cuenca Totoracocha,Digitales jóvenes,27,0.8,1104.83,tratamiento,0,0
+S02960,Loja,Socios pasivos,42,4.8,128.17,control,0,0
+S02398,Cuenca Centro,Digitales jóvenes,47,2.1,229.95,control,0,0
+S03192,Loja,Ahorristas tradicionales,48,7.2,1329.72,tratamiento,1,0
+S03091,Cuenca Centro,Socios pasivos,46,3.4,354.85,tratamiento,0,0
+S02675,Macas,Digitales jóvenes,37,2.6,754.53,tratamiento,1,0
+S01147,Cuenca Centro,Digitales jóvenes,20,1.5,769.81,control,0,0
+S02828,Loja,Microempresarios con crédito,32,12.9,693.59,tratamiento,1,0
+S02265,Gualaceo,Ahorristas tradicionales,65,8.8,778.56,control,0,0
+S06157,Cañar,Microempresarios con crédito,43,6.7,834.05,control,0,1
+S03260,Loja,Socios pasivos,40,5.6,98.45,control,0,0
+S02050,Cuenca Totoracocha,Socios pasivos,19,0.5,192.37,tratamiento,1,0
+S06137,Gualaceo,Socios pasivos,26,3.9,500.18,tratamiento,0,1
+S05380,Cañar,Socios pasivos,45,3.0,258.1,tratamiento,1,0
+S00883,Cuenca Totoracocha,Socios pasivos,46,3.0,229.86,tratamiento,0,0
+S05639,Gualaceo,Socios pasivos,33,5.5,79.29,control,0,0
+S05004,Azogues,Microempresarios con crédito,43,0.7,966.1,tratamiento,0,0
+S04951,Azogues,Socios pasivos,34,7.1,214.55,tratamiento,0,0
+S04897,Machala,Socios pasivos,19,0.5,62.32,control,0,0
+S01496,Cuenca Totoracocha,Digitales jóvenes,38,2.2,1644.61,control,0,0
+S06337,Machala,Digitales jóvenes,30,3.6,227.63,tratamiento,0,1
+S00495,Loja,Socios pasivos,49,1.4,345.97,control,0,0
+S03609,Machala,Ahorristas tradicionales,52,18.1,22669.89,tratamiento,0,0
+S02331,Loja,Socios pasivos,37,0.5,56.39,control,0,0
+S06298,Azogues,Socios pasivos,33,6.0,51.41,control,0,1
+S02502,Cuenca Centro,Ahorristas tradicionales,58,17.0,2736.35,control,0,0
+S00245,Gualaceo,Ahorristas tradicionales,62,5.2,2728.89,control,0,0
+S02084,Machala,Microempresarios con crédito,61,4.6,3183.8,tratamiento,0,0
+S01826,Cañar,Microempresarios con crédito,55,10.5,3161.3,control,0,0
+S01629,Azogues,Socios pasivos,39,4.5,450.37,tratamiento,1,0
+S00680,Azogues,Ahorristas tradicionales,59,13.8,4423.96,control,0,0
+S06045,Cuenca Centro,Digitales jóvenes,19,0.5,7210.41,tratamiento,0,1
+S04691,Cuenca Centro,Digitales jóvenes,19,0.5,1063.55,control,0,0
+S06035,Cuenca Totoracocha,Socios pasivos,52,2.2,276.91,control,0,1
+S06275,Gualaceo,Digitales jóvenes,23,2.1,1100.82,tratamiento,0,1
+S01275,Azogues,Socios pasivos,32,6.3,36.76,control,0,0
+S02335,Cuenca Totoracocha,Socios pasivos,34,2.1,37.26,control,0,0
+S02998,Machala,Socios pasivos,31,4.1,19.35,control,0,0
+S01400,Cuenca Totoracocha,Socios pasivos,36,5.0,175.79,control,0,0
+S01609,Cuenca Centro,Ahorristas tradicionales,62,15.2,853.14,tratamiento,0,0
+S05767,Cuenca Centro,Socios pasivos,40,7.7,201.84,tratamiento,0,0
+S01461,Cañar,Microempresarios con crédito,29,2.2,1643.85,control,0,0
+S03529,Loja,Socios pasivos,48,3.6,199.05,tratamiento,1,0
+S03631,Cuenca Centro,Digitales jóvenes,23,1.1,545.62,control,0,0
+S05272,Azogues,Socios pasivos,61,1.5,179.01,tratamiento,1,0
+S05879,Cuenca Centro,Microempresarios con crédito,23,4.5,1091.25,control,0,0
+S03172,Cuenca Totoracocha,Ahorristas tradicionales,66,14.4,1816.86,control,0,0
+S00641,Azogues,Socios pasivos,34,3.0,119.9,tratamiento,0,0
+S01298,Azogues,Socios pasivos,33,1.4,272.76,tratamiento,0,0
+S00382,Cuenca Centro,Digitales jóvenes,28,1.6,1062.68,control,0,0
+S03032,Macas,Socios pasivos,27,2.2,25.62,tratamiento,0,0
+S04558,Macas,Digitales jóvenes,25,4.6,1776.36,control,0,0
+S01243,Machala,Socios pasivos,29,9.1,24.14,control,0,0
+S05550,Machala,Socios pasivos,38,4.4,231.89,tratamiento,1,0
+S01399,Cuenca Centro,Microempresarios con crédito,55,7.4,2607.2,tratamiento,0,0
+S01900,Cuenca Centro,Socios pasivos,48,0.4,131.0,tratamiento,0,0
+S05356,Machala,Microempresarios con crédito,34,10.4,1443.3,control,0,0
+S06215,Loja,Digitales jóvenes,31,2.3,702.02,tratamiento,0,1
+S00525,Cuenca Centro,Digitales jóvenes,25,4.5,750.5,control,0,0
+S03934,Cuenca Centro,Microempresarios con crédito,46,5.8,971.45,tratamiento,1,0
+S05556,Loja,Ahorristas tradicionales,64,11.3,2129.08,tratamiento,1,0
+S03650,Gualaceo,Socios pasivos,39,1.0,301.03,control,0,0
+S06014,Loja,Socios pasivos,26,6.5,73.36,tratamiento,0,1
+S01141,Cuenca Centro,Ahorristas tradicionales,56,7.8,4250.54,tratamiento,0,0
+S00598,Azogues,Digitales jóvenes,25,1.7,1615.75,control,0,0
+S06281,Cuenca Centro,Digitales jóvenes,24,1.9,2482.04,control,0,1
+S03233,Loja,Socios pasivos,46,5.0,158.75,control,0,0
+S03986,Machala,Ahorristas tradicionales,64,24.8,2638.28,control,0,0
+S04400,Cañar,Socios pasivos,38,4.6,108.22,tratamiento,1,0
+S00696,Gualaceo,Socios pasivos,27,1.4,39.06,control,0,0
+S03307,Cuenca Centro,Ahorristas tradicionales,47,10.0,4256.34,control,0,0
+S04765,Macas,Socios pasivos,57,4.2,103.09,tratamiento,0,0
+S06113,Macas,Digitales jóvenes,22,3.0,424.26,control,0,1
+S01817,Cuenca Centro,Ahorristas tradicionales,61,17.4,1877.31,tratamiento,1,0
+S04409,Cañar,Digitales jóvenes,27,3.0,1563.5,tratamiento,0,0
+S04602,Loja,Socios pasivos,48,3.0,100.69,tratamiento,1,0
+S02404,Machala,Socios pasivos,37,9.1,572.65,control,0,0
+S02340,Macas,Ahorristas tradicionales,67,11.4,25257.01,control,0,0
+S06066,Loja,Digitales jóvenes,27,4.2,404.98,control,0,1
+S02017,Loja,Ahorristas tradicionales,61,9.2,607.13,tratamiento,0,0
+S00911,Machala,Ahorristas tradicionales,64,12.3,1976.19,tratamiento,0,0
+S00601,Azogues,Digitales jóvenes,24,0.4,724.41,control,0,0
+S02048,Loja,Digitales jóvenes,19,0.5,714.05,tratamiento,1,0
+S04859,Azogues,Microempresarios con crédito,44,5.7,808.74,control,0,0
+S03860,Macas,Socios pasivos,49,3.1,220.41,tratamiento,0,0
+S01014,Cañar,Socios pasivos,47,4.0,305.06,tratamiento,0,0
+S04849,Cañar,Socios pasivos,27,1.8,39.66,tratamiento,1,0
+S03743,Cuenca Totoracocha,Socios pasivos,29,3.0,206.22,tratamiento,0,0
+S06260,Machala,Socios pasivos,30,2.8,578.87,tratamiento,0,1
+S01076,Loja,Ahorristas tradicionales,59,22.5,12212.67,tratamiento,1,0
+S00886,Gualaceo,Microempresarios con crédito,44,7.3,1440.56,control,0,0
+S03194,Macas,Socios pasivos,50,8.6,125.97,tratamiento,0,0
+S02893,Cuenca Centro,Socios pasivos,36,4.3,98.43,tratamiento,1,0
+S06227,Loja,Socios pasivos,39,5.3,250.97,control,0,1
+S05615,Cuenca Totoracocha,Microempresarios con crédito,47,8.3,1542.68,tratamiento,1,0
+S03482,Cuenca Totoracocha,Microempresarios con crédito,55,16.1,14275.96,control,0,0
+S02808,Cuenca Centro,Socios pasivos,41,2.2,125.51,control,0,0
+S03331,Cuenca Centro,Socios pasivos,37,4.9,48.65,control,0,0
+S02842,Gualaceo,Digitales jóvenes,23,1.7,564.7,control,0,0
+S02669,Macas,Digitales jóvenes,39,4.9,375.81,tratamiento,0,0
+S06092,Machala,Socios pasivos,34,4.8,5.82,control,0,1
+S03863,Cuenca Totoracocha,Digitales jóvenes,28,3.4,857.05,control,0,0
+S06339,Cañar,Digitales jóvenes,20,1.5,4591.57,control,0,1
+S00720,Loja,Ahorristas tradicionales,70,23.4,2921.98,tratamiento,0,0
+S06317,Gualaceo,Digitales jóvenes,29,0.2,426.59,tratamiento,0,1
+S04488,Machala,Ahorristas tradicionales,71,12.7,5459.31,control,0,0
+S04161,Cuenca Totoracocha,Digitales jóvenes,34,3.5,619.84,tratamiento,0,0
+S05439,Machala,Ahorristas tradicionales,49,16.3,1168.22,tratamiento,0,0
+S03643,Loja,Digitales jóvenes,35,1.9,479.14,tratamiento,0,0
+S01133,Macas,Microempresarios con crédito,40,9.5,944.65,tratamiento,1,0
+S06129,Cuenca Centro,Digitales jóvenes,22,1.5,356.79,tratamiento,0,1
+S06328,Azogues,Digitales jóvenes,19,0.5,1055.87,tratamiento,0,1
+S04601,Cuenca Centro,Socios pasivos,38,2.9,135.35,control,0,0
+S02386,Loja,Socios pasivos,57,6.8,66.4,tratamiento,0,0
+S03174,Cuenca Centro,Digitales jóvenes,21,2.1,1451.69,tratamiento,0,0
+S02751,Cuenca Totoracocha,Socios pasivos,33,6.5,580.03,tratamiento,0,0
+S00288,Gualaceo,Socios pasivos,33,2.4,43.0,control,0,0
+S04811,Azogues,Socios pasivos,47,7.0,54.4,tratamiento,0,0
+S06039,Machala,Digitales jóvenes,34,1.8,2942.85,control,0,1
+S01042,Cuenca Centro,Microempresarios con crédito,51,6.3,2292.7,control,0,0
+S04446,Macas,Digitales jóvenes,35,0.6,378.82,control,0,0
+S01263,Cuenca Centro,Ahorristas tradicionales,49,24.1,4179.2,tratamiento,0,0
+S00900,Loja,Socios pasivos,46,3.5,257.01,control,0,0
+S03920,Gualaceo,Digitales jóvenes,19,0.5,335.22,tratamiento,1,0
+S02633,Machala,Digitales jóvenes,44,1.3,385.65,control,0,0
+S00736,Gualaceo,Digitales jóvenes,19,0.5,1790.27,control,0,0
+S06032,Azogues,Digitales jóvenes,23,0.3,252.98,tratamiento,1,1
+S06222,Cuenca Centro,Socios pasivos,44,9.2,147.83,control,0,1
+S03429,Cuenca Centro,Digitales jóvenes,27,1.2,1319.64,tratamiento,1,0
+S00388,Azogues,Socios pasivos,35,1.1,124.73,control,0,0
+S02060,Loja,Socios pasivos,20,1.5,50.22,tratamiento,1,0
+S06162,Cuenca Centro,Socios pasivos,53,2.9,28.5,tratamiento,0,1
+S02531,Cuenca Totoracocha,Ahorristas tradicionales,62,11.3,7806.05,control,0,0
+S06135,Azogues,Socios pasivos,44,4.2,52.34,control,0,1
+S04184,Gualaceo,Digitales jóvenes,36,2.6,3719.06,control,0,0
+S06096,Cuenca Centro,Digitales jóvenes,27,1.7,208.85,control,0,1
+S01786,Azogues,Socios pasivos,41,5.9,39.46,tratamiento,1,0
+S02782,Loja,Socios pasivos,46,0.4,452.68,tratamiento,1,0
+S02353,Loja,Digitales jóvenes,43,1.3,1391.36,control,0,0
+S02145,Cuenca Totoracocha,Socios pasivos,35,3.2,74.05,control,0,0
+S03473,Cuenca Totoracocha,Ahorristas tradicionales,56,17.0,2094.36,control,0,0
+S02174,Cuenca Centro,Microempresarios con crédito,44,4.1,1093.91,tratamiento,0,0
+S06209,Cuenca Totoracocha,Digitales jóvenes,31,1.4,2280.13,tratamiento,0,1
+S05784,Cuenca Centro,Microempresarios con crédito,36,2.8,3460.23,tratamiento,0,0
+S06344,Loja,Digitales jóvenes,27,2.2,481.2,tratamiento,0,1
+S04465,Cuenca Totoracocha,Microempresarios con crédito,36,3.1,1195.93,tratamiento,0,0
+S04486,Cuenca Totoracocha,Digitales jóvenes,30,4.1,2631.45,control,0,0
+S06354,Cuenca Totoracocha,Digitales jóvenes,20,1.5,353.87,tratamiento,0,1
+S05172,Cuenca Totoracocha,Socios pasivos,36,5.5,66.12,tratamiento,0,0
+S03918,Azogues,Ahorristas tradicionales,64,29.9,9119.88,tratamiento,0,0
+S02865,Cuenca Totoracocha,Socios pasivos,49,2.4,63.2,control,0,0
+S04203,Cuenca Totoracocha,Microempresarios con crédito,54,9.5,5601.68,tratamiento,1,0
+S03046,Gualaceo,Ahorristas tradicionales,67,16.6,2604.92,tratamiento,1,0
+S06338,Cuenca Centro,Socios pasivos,24,5.5,93.02,control,0,1
+S02014,Machala,Ahorristas tradicionales,46,10.8,867.29,control,0,0
+S01009,Macas,Socios pasivos,46,3.1,144.6,control,0,0
+S06299,Loja,Digitales jóvenes,19,0.5,2437.03,control,0,1
+S01196,Azogues,Socios pasivos,40,8.0,131.11,control,0,0
+S04051,Loja,Digitales jóvenes,36,1.8,3475.54,control,0,0
+S02677,Cuenca Totoracocha,Digitales jóvenes,27,1.8,1794.31,tratamiento,0,0
+S05058,Machala,Socios pasivos,55,2.3,105.55,control,0,0
+S04018,Azogues,Microempresarios con crédito,50,7.9,1159.4,tratamiento,0,0
+S05253,Cañar,Socios pasivos,52,6.4,402.68,tratamiento,0,0
+S00643,Loja,Ahorristas tradicionales,73,12.3,13477.97,tratamiento,0,0
+S01743,Cuenca Totoracocha,Microempresarios con crédito,55,4.8,1831.98,tratamiento,0,0
+S06284,Cuenca Totoracocha,Digitales jóvenes,31,1.7,2181.03,tratamiento,0,1
+S06265,Machala,Ahorristas tradicionales,61,30.9,4815.54,control,0,1
+S03535,Macas,Digitales jóvenes,22,1.6,333.1,control,0,0
+S02146,Machala,Socios pasivos,28,5.8,141.44,tratamiento,0,0
+S00797,Gualaceo,Digitales jóvenes,19,0.5,3940.88,control,0,0
+S04911,Machala,Microempresarios con crédito,44,1.7,773.61,tratamiento,1,0
+S01825,Cuenca Centro,Ahorristas tradicionales,54,7.2,11316.41,control,0,0
+S05708,Machala,Socios pasivos,45,4.2,534.23,tratamiento,0,0
+S06300,Loja,Digitales jóvenes,19,0.5,116.12,control,0,1
+S00640,Gualaceo,Digitales jóvenes,42,2.9,555.37,tratamiento,1,0
+S00968,Cuenca Centro,Ahorristas tradicionales,49,11.3,7526.75,control,0,0
+S03521,Cuenca Totoracocha,Digitales jóvenes,32,0.8,2419.78,control,0,0
+S05627,Cuenca Centro,Microempresarios con crédito,34,15.4,920.66,tratamiento,0,0
+S04323,Macas,Socios pasivos,30,4.1,236.48,tratamiento,1,0
+S06033,Machala,Digitales jóvenes,25,1.1,422.68,control,0,1
+S03481,Azogues,Digitales jóvenes,19,0.5,172.9,control,0,0
+S04511,Loja,Digitales jóvenes,43,0.8,938.99,control,0,0
+S01660,Machala,Microempresarios con crédito,52,11.6,1332.97,tratamiento,1,0
+S03803,Cuenca Centro,Socios pasivos,33,2.3,39.6,tratamiento,1,0
+S06319,Macas,Socios pasivos,40,4.9,141.06,control,0,1
+S02223,Machala,Socios pasivos,25,2.6,971.64,tratamiento,0,0
+S04709,Cuenca Totoracocha,Digitales jóvenes,44,2.4,117.62,tratamiento,0,0
+S01841,Cuenca Centro,Digitales jóvenes,19,0.5,2916.87,tratamiento,1,0
+S02618,Azogues,Digitales jóvenes,36,2.3,324.58,control,0,0
+S05517,Cuenca Totoracocha,Socios pasivos,67,9.6,348.53,tratamiento,0,0
+S02044,Macas,Ahorristas tradicionales,53,7.8,6551.13,tratamiento,0,0
+S06002,Cuenca Totoracocha,Socios pasivos,42,7.8,41.54,control,0,1
+S04206,Macas,Digitales jóvenes,29,1.3,1033.55,tratamiento,0,0
+S04207,Cuenca Centro,Socios pasivos,47,5.6,39.62,control,0,0
+S06302,Gualaceo,Digitales jóvenes,27,0.7,2309.86,tratamiento,0,1
+S05912,Cuenca Totoracocha,Digitales jóvenes,27,0.7,2038.55,tratamiento,1,0
+S03938,Machala,Ahorristas tradicionales,53,12.0,2935.69,control,0,0
+S05418,Azogues,Socios pasivos,40,4.6,107.09,tratamiento,0,0
+S06146,Macas,Socios pasivos,39,2.2,243.31,tratamiento,1,1
+S06126,Gualaceo,Socios pasivos,48,3.2,607.54,control,0,1
+S03600,Azogues,Ahorristas tradicionales,48,15.7,2103.11,control,0,0
+S06006,Machala,Socios pasivos,45,2.4,185.34,tratamiento,1,1
+S02661,Cañar,Microempresarios con crédito,36,4.5,1047.27,control,0,0
+S06114,Loja,Microempresarios con crédito,51,7.1,572.03,control,0,1
+S00913,Loja,Socios pasivos,43,4.6,302.04,tratamiento,0,0
+S03737,Cuenca Centro,Ahorristas tradicionales,50,13.1,652.89,tratamiento,0,0
+S02802,Cuenca Totoracocha,Digitales jóvenes,24,2.6,2520.4,tratamiento,1,0
+S06106,Cuenca Totoracocha,Socios pasivos,31,4.0,540.73,tratamiento,1,1
+S06021,Azogues,Digitales jóvenes,19,0.5,173.62,tratamiento,0,1
+S06017,Cañar,Digitales jóvenes,19,0.5,1022.96,tratamiento,0,1
+S03741,Machala,Digitales jóvenes,35,4.0,455.15,control,0,0
+S00254,Gualaceo,Socios pasivos,45,3.0,118.7,tratamiento,0,0
+S06077,Cuenca Totoracocha,Socios pasivos,23,4.3,130.15,control,0,1
+S02621,Gualaceo,Digitales jóvenes,23,1.8,620.85,control,0,0
+S04464,Cuenca Totoracocha,Digitales jóvenes,31,4.7,1869.93,tratamiento,1,0
+S01845,Cuenca Centro,Microempresarios con crédito,31,4.3,1709.15,tratamiento,0,0
+S03902,Loja,Socios pasivos,43,1.0,49.69,control,0,0
+S04252,Gualaceo,Socios pasivos,43,5.2,78.66,control,0,0
+S01774,Cuenca Totoracocha,Ahorristas tradicionales,70,7.0,9733.54,tratamiento,1,0
+S05268,Azogues,Socios pasivos,55,5.1,434.58,tratamiento,0,0
+S01233,Cuenca Centro,Ahorristas tradicionales,63,20.2,5696.08,tratamiento,1,0
+S05709,Cuenca Totoracocha,Socios pasivos,23,4.0,129.94,control,0,0
+S00652,Macas,Socios pasivos,45,3.3,131.96,control,0,0
+S02554,Loja,Microempresarios con crédito,54,11.0,28845.49,tratamiento,0,0
+S06082,Loja,Digitales jóvenes,31,3.1,3608.41,control,0,1
+S04480,Machala,Socios pasivos,48,3.2,143.82,tratamiento,1,0
+S04084,Machala,Microempresarios con crédito,53,7.3,1540.05,tratamiento,0,0
+S06048,Machala,Microempresarios con crédito,55,4.8,3989.59,control,0,1
+S05518,Cuenca Centro,Socios pasivos,48,2.3,115.4,tratamiento,0,0
+S05109,Cuenca Centro,Digitales jóvenes,22,1.9,3159.16,tratamiento,1,0
+S05964,Cuenca Totoracocha,Ahorristas tradicionales,62,11.0,1771.94,control,0,0
+S06005,Machala,Ahorristas tradicionales,62,7.4,2610.07,tratamiento,0,1
+S00530,Macas,Socios pasivos,19,0.5,170.39,control,0,0
+S02666,Azogues,Ahorristas tradicionales,70,12.2,2817.44,control,0,0
+S04854,Cuenca Centro,Socios pasivos,39,0.4,38.05,tratamiento,0,0
+S06277,Machala,Socios pasivos,39,7.1,550.04,tratamiento,0,1
+S01179,Cañar,Ahorristas tradicionales,56,4.7,32112.91,control,0,0
+S05918,Loja,Socios pasivos,20,1.5,304.35,tratamiento,1,0
+S00066,Machala,Socios pasivos,36,5.3,126.08,control,0,0
+S05012,Cuenca Centro,Digitales jóvenes,39,1.8,3710.96,tratamiento,1,0
+S01318,Machala,Socios pasivos,36,3.4,162.76,tratamiento,1,0
+S03502,Macas,Socios pasivos,35,0.8,52.99,tratamiento,0,0
+S05445,Gualaceo,Socios pasivos,53,4.5,1625.23,tratamiento,0,0
+S05713,Machala,Ahorristas tradicionales,50,16.8,3435.28,tratamiento,0,0
+S04439,Cuenca Centro,Socios pasivos,29,6.3,120.36,control,0,0
+S05260,Cuenca Totoracocha,Digitales jóvenes,28,4.4,1318.1,tratamiento,0,0
+S04933,Cañar,Ahorristas tradicionales,47,28.5,28659.87,control,0,0
+S03734,Cuenca Centro,Microempresarios con crédito,21,2.5,886.3,control,0,0
+S04153,Gualaceo,Ahorristas tradicionales,57,19.7,3527.65,control,0,0
+S01752,Machala,Socios pasivos,55,5.0,698.94,tratamiento,1,0
+S04672,Cuenca Totoracocha,Digitales jóvenes,27,2.4,1473.0,control,0,0
+S04788,Cuenca Totoracocha,Socios pasivos,36,4.0,49.81,control,0,0
+S05140,Cuenca Totoracocha,Ahorristas tradicionales,67,8.9,1998.71,control,0,0
+S06121,Cañar,Digitales jóvenes,25,1.3,975.32,control,0,1
+S01919,Cuenca Centro,Digitales jóvenes,31,3.3,497.0,tratamiento,0,0
+S03554,Machala,Ahorristas tradicionales,53,20.7,3361.8,control,0,0
+S03519,Loja,Digitales jóvenes,41,2.4,2331.61,tratamiento,0,0
+S03150,Loja,Socios pasivos,54,7.5,885.68,tratamiento,1,0
+S05125,Machala,Microempresarios con crédito,60,2.3,1691.4,control,0,0
+S06036,Azogues,Socios pasivos,53,7.0,153.03,tratamiento,1,1
+S05082,Cuenca Centro,Digitales jóvenes,23,3.0,2689.7,control,0,0
+S05354,Cuenca Totoracocha,Microempresarios con crédito,72,16.5,6867.57,control,0,0
+S06076,Cuenca Totoracocha,Digitales jóvenes,31,1.3,11692.38,control,0,1
+S01361,Azogues,Microempresarios con crédito,59,7.4,1694.2,tratamiento,0,0
+S02823,Cuenca Centro,Socios pasivos,46,1.3,223.61,tratamiento,0,0
+S06318,Gualaceo,Socios pasivos,36,4.3,369.89,control,0,1
+S02742,Machala,Socios pasivos,52,1.0,46.86,control,0,0
+S00992,Gualaceo,Socios pasivos,32,11.4,217.21,tratamiento,0,0
+S00723,Cuenca Totoracocha,Socios pasivos,32,2.1,332.71,tratamiento,0,0
+S00545,Loja,Socios pasivos,38,4.1,321.51,control,0,0
+S00039,Gualaceo,Socios pasivos,52,6.8,219.66,control,0,0
+S06139,Machala,Digitales jóvenes,19,0.5,1301.49,control,0,1
+S03108,Cuenca Centro,Digitales jóvenes,40,2.6,530.55,control,0,0
+S05561,Gualaceo,Digitales jóvenes,33,2.4,3061.79,tratamiento,0,0
+S00493,Cañar,Socios pasivos,40,6.3,201.5,tratamiento,1,0
+S04451,Cuenca Centro,Digitales jóvenes,37,1.0,1211.28,control,0,0
+S03069,Machala,Socios pasivos,35,4.0,256.73,tratamiento,1,0
+S06321,Loja,Digitales jóvenes,21,1.2,908.17,control,0,1
+S00104,Azogues,Digitales jóvenes,34,4.7,1442.51,tratamiento,0,0
+S04965,Cuenca Centro,Socios pasivos,32,6.6,49.08,tratamiento,1,0
+S01907,Macas,Digitales jóvenes,37,0.4,406.62,tratamiento,0,0
+S05607,Cuenca Centro,Ahorristas tradicionales,51,9.8,9088.07,tratamiento,0,0
+S06044,Gualaceo,Ahorristas tradicionales,54,11.5,5389.34,tratamiento,0,1
+S01690,Gualaceo,Ahorristas tradicionales,63,16.5,8719.96,control,0,0
+S03320,Machala,Digitales jóvenes,29,0.3,5859.65,control,0,0
+S02310,Cuenca Centro,Digitales jóvenes,30,0.9,2915.36,control,0,0
+S06362,Cuenca Totoracocha,Ahorristas tradicionales,65,25.2,6204.26,tratamiento,0,1
+S06187,Cañar,Socios pasivos,22,2.1,32.45,control,0,1
+S06308,Cuenca Centro,Digitales jóvenes,27,1.6,1016.21,control,0,1
+S04364,Cuenca Centro,Microempresarios con crédito,42,6.8,1173.95,tratamiento,1,0
+S06380,Cuenca Totoracocha,Socios pasivos,44,6.0,95.99,control,0,1
+S06133,Loja,Socios pasivos,41,3.1,50.02,tratamiento,0,1
+S06150,Loja,Microempresarios con crédito,41,1.1,427.46,control,0,1
+S04155,Gualaceo,Digitales jóvenes,19,0.5,407.95,control,0,0
+S04450,Loja,Socios pasivos,30,1.0,106.17,control,0,0
+S06272,Cuenca Centro,Digitales jóvenes,25,2.3,1424.01,control,0,1
+S02879,Gualaceo,Microempresarios con crédito,61,2.9,2004.95,tratamiento,1,0
+S04847,Cuenca Centro,Socios pasivos,40,5.3,95.41,control,0,0
+S02942,Cuenca Centro,Socios pasivos,34,0.4,39.96,tratamiento,1,0
+S04792,Cuenca Totoracocha,Ahorristas tradicionales,55,10.2,28179.27,tratamiento,0,0
+S00367,Machala,Socios pasivos,33,6.8,356.66,tratamiento,1,0
+S03541,Loja,Microempresarios con crédito,32,6.7,519.45,tratamiento,1,0
+S03505,Machala,Microempresarios con crédito,37,7.1,750.15,tratamiento,0,0
+S05404,Azogues,Digitales jóvenes,32,1.6,1209.07,tratamiento,1,0
+S04597,Machala,Digitales jóvenes,35,4.4,180.8,tratamiento,1,0
+S00214,Loja,Digitales jóvenes,33,7.2,350.01,tratamiento,0,0
+S03589,Loja,Digitales jóvenes,34,2.1,889.41,tratamiento,1,0
+S01446,Azogues,Microempresarios con crédito,53,3.7,1014.18,tratamiento,0,0
+S02968,Cañar,Socios pasivos,47,1.0,72.21,control,0,0
+S03779,Azogues,Digitales jóvenes,52,2.4,1703.4,control,0,0
+S06127,Machala,Digitales jóvenes,25,0.4,391.67,control,0,1
+S02503,Cuenca Totoracocha,Ahorristas tradicionales,65,21.7,3037.51,control,0,0
+S03242,Cuenca Totoracocha,Ahorristas tradicionales,41,7.8,4873.92,control,0,0
+S03799,Machala,Socios pasivos,40,6.7,80.68,control,0,0
+S04460,Gualaceo,Ahorristas tradicionales,57,6.3,11929.72,control,0,0
+S03036,Cañar,Microempresarios con crédito,35,9.7,3730.27,tratamiento,1,0
+S02160,Cuenca Totoracocha,Socios pasivos,38,3.9,722.79,tratamiento,0,0
+S04985,Macas,Socios pasivos,41,3.0,142.79,tratamiento,1,0
+S05422,Cuenca Centro,Socios pasivos,47,6.4,100.34,tratamiento,0,0
+S05204,Macas,Digitales jóvenes,22,1.5,333.95,control,0,0
+S06194,Cañar,Digitales jóvenes,23,4.1,2380.7,control,0,1
+S00813,Cuenca Centro,Socios pasivos,45,5.6,108.57,control,0,0
+S03900,Azogues,Microempresarios con crédito,38,15.2,7140.02,tratamiento,0,0
+S05645,Cañar,Digitales jóvenes,33,1.0,2823.14,control,0,0
+S06304,Loja,Socios pasivos,42,4.5,180.17,tratamiento,1,1
+S06326,Cuenca Centro,Digitales jóvenes,33,2.2,108.91,control,0,1
+S06369,Gualaceo,Digitales jóvenes,31,4.7,547.98,control,0,1
+S02312,Loja,Digitales jóvenes,19,0.5,1042.67,tratamiento,0,0
+S00399,Loja,Microempresarios con crédito,60,7.5,2438.08,tratamiento,0,0
+S06340,Machala,Digitales jóvenes,27,5.6,257.54,control,0,1
+S01029,Loja,Socios pasivos,39,1.7,434.18,control,0,0
+S02684,Cuenca Totoracocha,Socios pasivos,37,2.8,97.5,tratamiento,1,0
+S00325,Cañar,Digitales jóvenes,35,4.1,235.18,control,0,0
+S03057,Cuenca Centro,Ahorristas tradicionales,51,21.1,4078.38,tratamiento,0,0
+S06074,Loja,Digitales jóvenes,28,4.1,2339.62,tratamiento,0,1
+S01341,Loja,Ahorristas tradicionales,66,15.8,4495.27,tratamiento,0,0
+S04828,Macas,Ahorristas tradicionales,63,10.8,6661.86,tratamiento,1,0
+S01407,Cuenca Centro,Ahorristas tradicionales,60,5.6,3376.45,tratamiento,1,0
+S06183,Machala,Socios pasivos,50,2.2,123.88,control,0,1
+S03453,Macas,Ahorristas tradicionales,54,6.9,10129.59,control,0,0
+S02994,Gualaceo,Socios pasivos,47,1.7,151.29,control,0,0
+S01059,Machala,Microempresarios con crédito,64,7.0,2475.08,control,0,0
+S03061,Gualaceo,Socios pasivos,45,2.9,25.26,tratamiento,1,0
+S02513,Cuenca Totoracocha,Socios pasivos,48,7.3,130.15,control,0,0
+S06360,Cuenca Centro,Microempresarios con crédito,49,5.3,2450.45,tratamiento,0,1
+S01667,Cuenca Centro,Digitales jóvenes,31,3.5,2565.67,control,0,0
+S01387,Cuenca Totoracocha,Microempresarios con crédito,68,9.0,26134.43,tratamiento,0,0
+S01303,Machala,Socios pasivos,42,0.6,80.67,control,0,0
+S02028,Macas,Socios pasivos,39,2.7,77.35,tratamiento,1,0
+S03763,Cuenca Centro,Socios pasivos,27,1.7,133.33,tratamiento,1,0
+S03844,Cuenca Totoracocha,Digitales jóvenes,25,1.7,390.39,control,0,0
+S05100,Loja,Digitales jóvenes,23,1.1,2614.86,tratamiento,0,0
+S00115,Cuenca Centro,Ahorristas tradicionales,65,7.9,16729.78,tratamiento,1,0
+S06047,Machala,Socios pasivos,29,7.0,609.68,tratamiento,0,1
+S03622,Gualaceo,Socios pasivos,29,6.7,39.6,tratamiento,0,0
+S01823,Loja,Digitales jóvenes,25,3.8,1005.76,control,0,0
+S03018,Cuenca Centro,Microempresarios con crédito,37,2.9,2992.69,control,0,0
+S01683,Cuenca Centro,Socios pasivos,35,1.0,84.61,tratamiento,1,0
+S05739,Cuenca Centro,Digitales jóvenes,32,0.6,3132.73,tratamiento,1,0
+S00243,Gualaceo,Socios pasivos,24,3.7,55.28,control,0,0
+S04721,Azogues,Digitales jóvenes,26,4.5,851.06,control,0,0
+S00750,Cuenca Centro,Socios pasivos,28,4.4,62.5,control,0,0
+S03323,Gualaceo,Digitales jóvenes,36,2.5,667.6,tratamiento,0,0
+S04617,Gualaceo,Digitales jóvenes,27,1.3,2248.76,tratamiento,1,0
+S03888,Cuenca Centro,Socios pasivos,36,1.6,83.12,control,0,0
+S04485,Cuenca Totoracocha,Digitales jóvenes,19,0.5,1370.74,control,0,0
+S02903,Macas,Socios pasivos,53,3.5,55.0,control,0,0
+S04837,Cañar,Ahorristas tradicionales,63,22.4,1476.16,tratamiento,1,0
+S06345,Cuenca Totoracocha,Digitales jóvenes,20,1.5,934.8,control,0,1
+S04122,Cuenca Centro,Digitales jóvenes,23,4.5,257.41,tratamiento,0,0
+S01946,Azogues,Ahorristas tradicionales,36,9.4,1409.04,control,0,0
+S06331,Cuenca Totoracocha,Digitales jóvenes,36,2.7,1061.48,tratamiento,0,1
+S05054,Cuenca Centro,Ahorristas tradicionales,41,11.4,1756.97,control,0,0
+S02642,Gualaceo,Microempresarios con crédito,62,5.3,2375.87,control,0,0
+S00172,Machala,Digitales jóvenes,43,3.7,2128.98,control,0,0
+S00381,Cuenca Centro,Ahorristas tradicionales,64,5.3,8703.21,tratamiento,1,0
+S06210,Macas,Ahorristas tradicionales,61,18.2,6541.41,control,0,1
+S01371,Loja,Socios pasivos,59,5.5,550.6,control,0,0
+S01978,Cuenca Centro,Socios pasivos,45,2.5,441.81,control,0,0
+S03281,Azogues,Socios pasivos,39,1.9,104.99,tratamiento,0,0
+S06243,Machala,Ahorristas tradicionales,61,20.7,3917.77,control,0,1
+S01693,Loja,Ahorristas tradicionales,75,16.2,10506.54,control,0,0
+S02681,Machala,Ahorristas tradicionales,73,7.0,2402.61,control,0,0
+S04352,Machala,Digitales jóvenes,33,1.0,335.64,tratamiento,0,0
+S06086,Machala,Digitales jóvenes,44,3.2,1856.61,control,0,1
+S00488,Machala,Digitales jóvenes,28,0.6,1027.13,tratamiento,1,0
+S03297,Cuenca Centro,Socios pasivos,44,4.8,68.94,control,0,0
+S00249,Loja,Ahorristas tradicionales,59,10.8,9800.55,control,0,0
+S01302,Machala,Socios pasivos,46,5.8,405.76,control,0,0
+S03958,Cañar,Socios pasivos,32,8.6,52.14,control,0,0
+S06118,Machala,Digitales jóvenes,20,1.5,621.06,tratamiento,0,1
+S01218,Cuenca Totoracocha,Microempresarios con crédito,48,14.8,11538.03,control,0,0
+S06057,Loja,Socios pasivos,37,2.0,99.2,control,0,1
+S06081,Cuenca Centro,Socios pasivos,32,2.9,657.41,control,0,1
+S02574,Cañar,Ahorristas tradicionales,55,14.4,24334.66,tratamiento,1,0
+S04368,Cuenca Centro,Socios pasivos,29,5.5,32.9,control,0,0
+S00562,Cañar,Digitales jóvenes,19,0.5,2690.16,tratamiento,0,0
+S04522,Cuenca Totoracocha,Ahorristas tradicionales,62,6.5,1067.01,tratamiento,1,0
+S05151,Cuenca Totoracocha,Socios pasivos,43,4.6,260.23,tratamiento,1,0
+S00107,Cuenca Centro,Socios pasivos,38,2.6,343.56,control,0,0
+S03301,Machala,Microempresarios con crédito,61,6.8,16292.77,control,0,0
+S02811,Machala,Ahorristas tradicionales,61,12.8,4743.62,tratamiento,1,0
+S03230,Cuenca Totoracocha,Microempresarios con crédito,57,2.5,947.67,tratamiento,0,0
+S06182,Cañar,Digitales jóvenes,19,0.5,345.46,control,0,1
+S02693,Macas,Ahorristas tradicionales,62,6.4,1526.77,control,0,0
+S03371,Azogues,Digitales jóvenes,23,1.9,2888.39,tratamiento,0,0
+S06225,Gualaceo,Digitales jóvenes,24,0.9,799.01,tratamiento,0,1
+S00704,Azogues,Digitales jóvenes,33,1.3,1237.17,tratamiento,0,0
+S00427,Cañar,Digitales jóvenes,22,0.9,275.35,control,0,0
+S06104,Azogues,Digitales jóvenes,42,1.7,705.42,control,0,1
+S03070,Cuenca Centro,Digitales jóvenes,22,3.5,594.86,control,0,0
+S00347,Machala,Digitales jóvenes,19,0.5,43.04,control,0,0
+S00183,Gualaceo,Socios pasivos,48,3.6,164.64,control,0,0
+S02327,Loja,Ahorristas tradicionales,44,13.0,5877.13,tratamiento,1,0
+S02735,Cuenca Centro,Socios pasivos,49,9.3,37.42,tratamiento,0,0
+S01500,Loja,Socios pasivos,19,0.5,1773.02,control,0,0
+S04949,Cañar,Digitales jóvenes,35,1.5,194.23,tratamiento,1,0
+S02380,Cuenca Centro,Microempresarios con crédito,46,11.1,852.99,control,0,0
+S01869,Cuenca Centro,Digitales jóvenes,19,0.5,546.17,tratamiento,0,0
+S05374,Cañar,Socios pasivos,36,7.3,180.35,control,0,0
+S01173,Loja,Socios pasivos,35,5.5,37.91,tratamiento,0,0
+S01232,Gualaceo,Socios pasivos,34,2.1,268.17,control,0,0
+S02123,Cuenca Centro,Socios pasivos,50,2.0,142.38,control,0,0
+S03614,Cañar,Socios pasivos,36,1.6,163.32,control,0,0
+S06189,Cuenca Totoracocha,Digitales jóvenes,21,2.5,2036.16,control,0,1
+S02158,Azogues,Socios pasivos,50,3.1,355.38,tratamiento,0,0
+S04948,Loja,Socios pasivos,27,4.4,174.36,tratamiento,1,0
+S03989,Machala,Digitales jóvenes,35,4.4,5848.71,control,0,0
+S01498,Loja,Digitales jóvenes,19,0.5,1226.95,control,0,0
+S06001,Machala,Digitales jóvenes,37,2.2,422.96,tratamiento,0,1
+S05057,Gualaceo,Digitales jóvenes,19,0.5,1191.75,control,0,0
+S02850,Cuenca Centro,Ahorristas tradicionales,54,20.9,3698.28,control,0,0
+S00298,Cuenca Centro,Ahorristas tradicionales,54,27.1,340.91,control,0,0
+S03551,Macas,Ahorristas tradicionales,61,5.9,3524.42,control,0,0
+S06169,Cuenca Centro,Socios pasivos,34,2.4,20.91,control,0,1
+S04882,Loja,Digitales jóvenes,37,2.8,730.63,control,0,0
+S02278,Azogues,Socios pasivos,31,8.7,731.65,control,0,0
+S03745,Cuenca Totoracocha,Digitales jóvenes,23,2.0,234.76,tratamiento,0,0
+S03853,Macas,Socios pasivos,38,3.2,98.43,tratamiento,0,0
+S02091,Cuenca Totoracocha,Socios pasivos,33,5.8,60.47,tratamiento,0,0
+S06333,Machala,Socios pasivos,36,4.5,161.95,control,0,1
+S03300,Loja,Digitales jóvenes,26,2.2,3611.23,control,0,0
+S03166,Macas,Microempresarios con crédito,66,11.3,24475.9,tratamiento,0,0
+S00378,Loja,Digitales jóvenes,42,1.7,911.18,control,0,0
+S06201,Machala,Digitales jóvenes,30,2.8,653.6,control,0,1
+S05333,Azogues,Digitales jóvenes,49,3.3,1900.86,tratamiento,0,0
+S04618,Cañar,Ahorristas tradicionales,56,8.5,4617.31,control,0,0
+S03933,Azogues,Socios pasivos,46,10.1,108.18,tratamiento,0,0
+S02382,Cuenca Totoracocha,Socios pasivos,42,1.3,253.8,tratamiento,1,0
+S02289,Macas,Microempresarios con crédito,39,9.4,1197.83,tratamiento,1,0
+S06280,Loja,Microempresarios con crédito,53,15.5,1313.65,control,0,1
+S05067,Gualaceo,Socios pasivos,45,2.8,355.05,control,0,0
+S01390,Cuenca Totoracocha,Microempresarios con crédito,39,5.6,1083.79,control,0,0
+S05234,Macas,Ahorristas tradicionales,49,11.9,34498.39,control,0,0
+S00094,Cuenca Centro,Socios pasivos,39,2.4,1995.0,control,0,0
+S04894,Gualaceo,Digitales jóvenes,19,0.4,721.72,control,0,0
+S01654,Machala,Socios pasivos,28,6.4,111.41,control,0,0
+S05317,Cuenca Centro,Microempresarios con crédito,50,4.3,604.76,control,0,0
+S00663,Cuenca Centro,Digitales jóvenes,34,1.6,3449.39,tratamiento,1,0
+S01034,Loja,Microempresarios con crédito,62,9.0,2819.68,tratamiento,0,0
+S06161,Cañar,Microempresarios con crédito,67,4.8,2751.57,control,0,1
+S06166,Azogues,Socios pasivos,56,5.4,645.57,control,0,1
+S03231,Macas,Digitales jóvenes,32,2.9,1151.22,control,0,0
+S01852,Azogues,Microempresarios con crédito,51,6.4,4614.42,control,0,0
+S01277,Cañar,Ahorristas tradicionales,50,13.0,676.43,control,0,0
+S02613,Machala,Socios pasivos,26,7.5,95.13,control,0,0
+S00573,Azogues,Microempresarios con crédito,50,8.3,5526.75,control,0,0
+S00264,Macas,Socios pasivos,49,5.3,42.46,tratamiento,0,0
+S02315,Macas,Socios pasivos,49,5.6,482.95,tratamiento,0,0
+S03775,Gualaceo,Digitales jóvenes,28,3.2,669.88,control,0,0
+S03681,Cuenca Centro,Socios pasivos,51,7.9,51.48,tratamiento,0,0
+S06080,Cañar,Digitales jóvenes,32,2.0,589.84,tratamiento,0,1
+S00289,Machala,Digitales jóvenes,35,3.1,275.66,tratamiento,0,0
+S05629,Cuenca Centro,Microempresarios con crédito,56,10.8,4871.65,control,0,0
+S04148,Macas,Ahorristas tradicionales,65,10.2,9239.83,tratamiento,0,0
+S06346,Azogues,Digitales jóvenes,26,2.6,938.54,tratamiento,0,1
+S04833,Machala,Ahorristas tradicionales,51,11.1,41812.84,control,0,0
+S06046,Machala,Socios pasivos,28,1.5,81.13,tratamiento,0,1
+S06041,Macas,Digitales jóvenes,30,3.8,362.4,tratamiento,1,1
+S02792,Azogues,Digitales jóvenes,26,2.4,3568.07,control,0,0
+S04379,Loja,Digitales jóvenes,26,1.9,1215.98,tratamiento,0,0
+S04483,Azogues,Microempresarios con crédito,50,11.5,3660.79,tratamiento,1,0
+S05346,Machala,Ahorristas tradicionales,59,11.9,36610.26,control,0,0
+S03829,Loja,Digitales jóvenes,25,1.7,919.67,tratamiento,0,0
+S00922,Cuenca Centro,Digitales jóvenes,37,5.0,202.89,tratamiento,0,0
+S02256,Loja,Digitales jóvenes,35,1.5,1337.23,tratamiento,0,0
+S04572,Gualaceo,Socios pasivos,42,8.8,901.13,tratamiento,0,0
+S00067,Loja,Ahorristas tradicionales,71,12.5,3570.58,tratamiento,0,0
+S06112,Loja,Socios pasivos,26,1.0,1691.81,control,0,1
+S03784,Cuenca Totoracocha,Ahorristas tradicionales,37,4.4,5989.23,tratamiento,1,0
+S01847,Cuenca Totoracocha,Digitales jóvenes,19,0.5,184.09,tratamiento,1,0
+S05654,Loja,Digitales jóvenes,20,1.5,2242.5,control,0,0
+S00684,Loja,Microempresarios con crédito,35,2.5,4286.06,tratamiento,0,0
+S01426,Cuenca Totoracocha,Socios pasivos,44,8.7,97.2,tratamiento,1,0
+S01056,Azogues,Digitales jóvenes,19,0.5,3542.45,tratamiento,0,0
+S05462,Cañar,Socios pasivos,44,4.1,124.81,tratamiento,0,0
+S00774,Machala,Digitales jóvenes,48,3.6,1018.08,tratamiento,0,0
+S06363,Cuenca Centro,Socios pasivos,24,5.5,157.35,control,0,1
+S00792,Cañar,Digitales jóvenes,23,1.1,955.39,control,0,0
+S00647,Gualaceo,Socios pasivos,24,4.6,99.0,control,0,0
+S05470,Cuenca Centro,Socios pasivos,29,3.0,198.24,tratamiento,0,0
+S05533,Cañar,Digitales jóvenes,41,4.6,489.0,tratamiento,0,0
+S00065,Gualaceo,Socios pasivos,46,5.0,102.44,tratamiento,1,0
+S06258,Loja,Socios pasivos,40,0.7,79.8,tratamiento,0,1
+S06330,Loja,Digitales jóvenes,32,4.2,770.37,control,0,1
+S03964,Cuenca Centro,Ahorristas tradicionales,56,15.4,4517.78,control,0,0
+S05455,Macas,Socios pasivos,50,2.7,42.29,control,0,0
+S03816,Azogues,Socios pasivos,39,2.9,476.58,tratamiento,0,0
+S05397,Macas,Socios pasivos,46,1.6,58.25,control,0,0
+S01718,Loja,Digitales jóvenes,36,0.5,305.17,tratamiento,0,0
+S05980,Cuenca Centro,Socios pasivos,36,2.5,561.07,tratamiento,0,0
+S03029,Cuenca Centro,Socios pasivos,51,6.4,84.39,tratamiento,0,0
+S03706,Cuenca Centro,Ahorristas tradicionales,68,38.5,1983.97,control,0,0
+S03916,Cuenca Centro,Socios pasivos,52,10.3,136.07,tratamiento,0,0
+S05263,Azogues,Socios pasivos,51,2.8,188.5,tratamiento,1,0
+S05412,Cuenca Centro,Socios pasivos,44,4.4,37.06,tratamiento,0,0
+S01704,Macas,Ahorristas tradicionales,69,24.6,19518.48,tratamiento,0,0
+S04397,Machala,Socios pasivos,46,2.1,149.56,tratamiento,0,0
+S04987,Gualaceo,Ahorristas tradicionales,63,22.7,350.94,control,0,0
+S06119,Cuenca Centro,Socios pasivos,30,2.8,67.91,control,0,1
+S04804,Cuenca Totoracocha,Microempresarios con crédito,56,6.6,1720.44,tratamiento,0,0
+S01061,Loja,Socios pasivos,32,5.6,71.69,tratamiento,0,0
+S04387,Loja,Ahorristas tradicionales,56,6.2,12654.46,tratamiento,0,0
+S05449,Machala,Socios pasivos,40,12.7,165.48,tratamiento,1,0
+S04336,Machala,Ahorristas tradicionales,59,32.6,9215.04,tratamiento,0,0
+S05053,Gualaceo,Socios pasivos,31,3.2,38.7,control,0,0
+S01575,Cuenca Totoracocha,Ahorristas tradicionales,48,5.6,971.74,control,0,0
+S06123,Cañar,Socios pasivos,27,5.8,127.52,control,0,1
+S01200,Azogues,Ahorristas tradicionales,64,17.6,12427.56,tratamiento,0,0
+S00049,Azogues,Microempresarios con crédito,34,4.7,875.25,tratamiento,1,0
+S06341,Cuenca Centro,Ahorristas tradicionales,53,9.5,1261.15,control,0,1
+S03976,Cuenca Centro,Digitales jóvenes,23,1.2,700.66,tratamiento,0,0
+S04764,Loja,Socios pasivos,49,0.4,23.24,control,0,0
+S01530,Loja,Socios pasivos,40,3.8,73.66,control,0,0
+S04734,Machala,Ahorristas tradicionales,43,13.3,8215.23,tratamiento,0,0
+S02338,Machala,Ahorristas tradicionales,45,23.6,7417.38,control,0,0
+S03188,Cuenca Centro,Microempresarios con crédito,48,2.8,6109.66,tratamiento,0,0
+S03963,Azogues,Ahorristas tradicionales,61,22.4,1334.86,tratamiento,1,0
+S00432,Cuenca Centro,Microempresarios con crédito,51,10.6,9429.73,control,0,0
+S00029,Macas,Digitales jóvenes,22,3.1,679.47,tratamiento,0,0
+S06171,Cuenca Centro,Digitales jóvenes,38,2.0,1628.67,control,0,1
+S02603,Cañar,Digitales jóvenes,30,0.9,554.48,tratamiento,0,0
+S06034,Machala,Digitales jóvenes,19,0.5,507.41,tratamiento,0,1
+S02414,Cuenca Centro,Ahorristas tradicionales,56,12.1,3547.72,tratamiento,1,0
+S02214,Cuenca Totoracocha,Microempresarios con crédito,55,11.6,4691.98,control,0,0
+S04476,Loja,Socios pasivos,36,4.0,94.24,control,0,0
+S00873,Macas,Microempresarios con crédito,37,7.4,2418.97,control,0,0
+S03957,Cuenca Centro,Socios pasivos,31,5.9,124.78,tratamiento,0,0
+S05068,Cuenca Centro,Socios pasivos,41,4.4,30.65,control,0,0
+S04121,Cuenca Totoracocha,Socios pasivos,37,3.4,68.48,control,0,0
+S05549,Cuenca Centro,Ahorristas tradicionales,63,9.5,1974.08,control,0,0
+S03363,Gualaceo,Socios pasivos,45,7.7,108.93,tratamiento,0,0
+S05955,Cuenca Centro,Ahorristas tradicionales,56,5.5,3398.33,tratamiento,0,0
+S04528,Machala,Digitales jóvenes,39,1.4,395.02,control,0,0
+S06193,Machala,Ahorristas tradicionales,45,4.5,12116.11,control,0,1
+S00806,Cuenca Totoracocha,Digitales jóvenes,19,0.5,733.28,control,0,0
+S01149,Machala,Digitales jóvenes,26,1.6,190.93,tratamiento,0,0
+S00670,Cuenca Centro,Ahorristas tradicionales,65,15.3,2645.07,control,0,0
+S01765,Cuenca Centro,Digitales jóvenes,31,7.1,1268.01,tratamiento,0,0
+S01755,Cuenca Centro,Microempresarios con crédito,23,3.3,732.72,control,0,0
+S00522,Cuenca Totoracocha,Socios pasivos,24,5.5,222.38,control,0,0
+S06237,Cuenca Centro,Socios pasivos,34,9.9,163.23,control,0,1
+S02211,Machala,Socios pasivos,44,3.4,84.04,tratamiento,0,0
+S04654,Cuenca Totoracocha,Socios pasivos,41,2.6,461.43,control,0,0
+S05061,Azogues,Socios pasivos,58,1.9,407.93,tratamiento,0,0
+S04500,Machala,Microempresarios con crédito,49,11.1,2033.52,tratamiento,0,0
+S06153,Loja,Digitales jóvenes,43,2.0,2457.34,control,0,1
+S00724,Gualaceo,Socios pasivos,29,3.7,791.6,control,0,0
+S06111,Cuenca Centro,Digitales jóvenes,19,0.5,149.1,control,0,1
+S04790,Azogues,Socios pasivos,40,11.9,332.07,control,0,0
+S01180,Loja,Ahorristas tradicionales,52,17.2,2569.02,control,0,0
+S05126,Cuenca Centro,Socios pasivos,51,2.4,252.48,control,0,0
+S02090,Machala,Microempresarios con crédito,49,6.5,3558.37,tratamiento,0,0
+S06316,Cuenca Centro,Socios pasivos,52,1.0,261.27,control,0,1
+S06223,Machala,Microempresarios con crédito,57,4.9,6423.27,tratamiento,1,1
+S00596,Cuenca Centro,Ahorristas tradicionales,63,9.8,9167.31,tratamiento,0,0
+S02806,Gualaceo,Ahorristas tradicionales,50,9.9,4183.44,tratamiento,0,0
+S04264,Loja,Socios pasivos,25,6.5,90.32,control,0,0
+S03870,Cañar,Digitales jóvenes,31,2.5,1374.98,control,0,0
+S06184,Azogues,Digitales jóvenes,31,3.1,1524.35,control,0,1
+S03375,Machala,Socios pasivos,42,4.3,118.07,control,0,0
+S04169,Loja,Socios pasivos,53,3.4,94.2,tratamiento,0,0
+S02950,Macas,Socios pasivos,24,4.3,49.61,tratamiento,0,0
+S05792,Azogues,Socios pasivos,54,1.8,293.75,tratamiento,0,0
+S04748,Machala,Ahorristas tradicionales,60,25.8,15151.05,tratamiento,0,0
+S01183,Macas,Digitales jóvenes,48,3.9,3765.14,tratamiento,0,0
+S04008,Machala,Microempresarios con crédito,40,6.0,2207.67,tratamiento,1,0
+S02283,Machala,Socios pasivos,56,1.4,252.56,tratamiento,0,0
+S03397,Macas,Socios pasivos,28,2.6,402.72,tratamiento,0,0
+S01505,Cuenca Centro,Socios pasivos,63,4.0,64.37,tratamiento,1,0
+S03966,Azogues,Microempresarios con crédito,37,7.4,2746.55,tratamiento,0,0
+S06293,Loja,Digitales jóvenes,25,3.5,451.85,tratamiento,0,1
+S03385,Loja,Ahorristas tradicionales,67,8.7,10267.88,tratamiento,0,0
+S06089,Cuenca Centro,Socios pasivos,42,4.9,70.4,control,0,1
+S01613,Azogues,Digitales jóvenes,26,2.5,69.75,control,0,0
+S05604,Cañar,Socios pasivos,40,0.8,318.91,tratamiento,1,0
+S02409,Cañar,Socios pasivos,63,1.6,57.6,control,0,0
+S02526,Azogues,Digitales jóvenes,36,3.4,375.13,tratamiento,1,0
+S05694,Machala,Socios pasivos,33,4.4,58.45,control,0,0
+S01655,Loja,Ahorristas tradicionales,52,9.2,5269.33,control,0,0
+S03361,Azogues,Digitales jóvenes,44,3.5,658.78,tratamiento,0,0
+S06185,Cuenca Centro,Digitales jóvenes,27,3.9,641.16,control,0,1
+S01402,Azogues,Socios pasivos,36,5.3,161.85,tratamiento,0,0
+S01480,Loja,Ahorristas tradicionales,72,7.3,10358.88,tratamiento,1,0
+S02204,Machala,Ahorristas tradicionales,69,8.8,1864.51,tratamiento,0,0
+S00760,Cuenca Totoracocha,Socios pasivos,44,6.2,76.6,control,0,0
+S02941,Cuenca Centro,Microempresarios con crédito,54,9.0,1681.51,tratamiento,0,0
+S01643,Cuenca Totoracocha,Microempresarios con crédito,52,8.9,6409.68,control,0,0
+S06142,Macas,Digitales jóvenes,27,2.6,639.2,control,0,1
+S01112,Macas,Socios pasivos,34,7.6,152.36,control,0,0
+S06004,Loja,Digitales jóvenes,32,1.9,251.21,tratamiento,0,1
+S03633,Cañar,Ahorristas tradicionales,52,13.1,7089.69,tratamiento,0,0
+S00902,Azogues,Socios pasivos,39,2.6,108.59,tratamiento,1,0
+S00994,Cuenca Totoracocha,Microempresarios con crédito,20,1.5,804.72,tratamiento,0,0
+S03534,Cañar,Microempresarios con crédito,38,9.7,3661.67,tratamiento,0,0
+S01770,Loja,Socios pasivos,61,2.0,186.57,tratamiento,0,0
+S03462,Azogues,Ahorristas tradicionales,55,8.2,5118.51,tratamiento,1,0
+S03044,Cuenca Centro,Socios pasivos,41,3.0,307.63,tratamiento,1,0
+S04778,Cuenca Totoracocha,Socios pasivos,28,2.3,178.33,control,0,0
+S01297,Cañar,Ahorristas tradicionales,60,10.7,1653.06,tratamiento,0,0
+S00331,Gualaceo,Digitales jóvenes,31,0.8,915.55,tratamiento,0,0
+S05671,Cuenca Centro,Microempresarios con crédito,71,10.9,2969.61,control,0,0
+S02374,Cuenca Centro,Socios pasivos,43,5.4,419.56,control,0,0
+S05032,Azogues,Socios pasivos,43,1.4,723.24,control,0,0
+S06208,Machala,Socios pasivos,41,4.9,167.98,control,0,1
+S01861,Azogues,Ahorristas tradicionales,50,6.2,4327.67,tratamiento,1,0
+S04297,Azogues,Socios pasivos,45,3.5,398.15,control,0,0
+S01085,Cuenca Centro,Ahorristas tradicionales,46,6.2,5403.14,tratamiento,1,0
+S01570,Cuenca Centro,Ahorristas tradicionales,63,15.6,248.63,control,0,0
+S04412,Machala,Socios pasivos,48,5.1,41.48,tratamiento,0,0
+S01904,Cuenca Totoracocha,Ahorristas tradicionales,68,16.0,1182.37,control,0,0
+S04502,Cuenca Totoracocha,Digitales jóvenes,34,4.1,6875.37,control,0,0
+S05608,Loja,Digitales jóvenes,22,3.5,548.7,tratamiento,1,0
+S00915,Machala,Digitales jóvenes,45,2.3,1302.34,control,0,0
+S05476,Cuenca Centro,Microempresarios con crédito,42,11.3,2534.45,control,0,0
+S05487,Machala,Socios pasivos,31,3.4,151.62,tratamiento,1,0
+S05075,Cuenca Centro,Ahorristas tradicionales,55,11.1,4614.88,control,0,0
+S02972,Cuenca Centro,Ahorristas tradicionales,59,9.1,5387.26,control,0,0
+S04796,Loja,Socios pasivos,47,4.3,75.97,control,0,0
+S04448,Cuenca Centro,Socios pasivos,51,6.9,93.19,control,0,0
+S03280,Cuenca Totoracocha,Digitales jóvenes,29,1.6,2300.23,control,0,0
+S04530,Cuenca Totoracocha,Socios pasivos,41,6.5,45.29,control,0,0
+S06297,Machala,Socios pasivos,40,6.1,60.66,control,0,1
+S00280,Azogues,Digitales jóvenes,43,4.1,1911.48,control,0,0
+S00615,Gualaceo,Socios pasivos,41,3.3,59.89,control,0,0
+S06325,Machala,Digitales jóvenes,29,2.3,1128.55,control,0,1
+S02241,Cuenca Centro,Socios pasivos,34,8.0,68.06,tratamiento,0,0
+S04247,Machala,Ahorristas tradicionales,56,7.3,1905.91,control,0,0
+S06101,Machala,Microempresarios con crédito,49,3.2,565.74,tratamiento,0,1
+S02009,Macas,Digitales jóvenes,31,4.7,1291.12,control,0,0
+S06320,Machala,Digitales jóvenes,28,3.0,1897.05,control,0,1
+S05435,Macas,Ahorristas tradicionales,46,13.0,2755.08,tratamiento,0,0
+S02034,Machala,Socios pasivos,38,2.9,67.06,tratamiento,0,0
+S06378,Machala,Microempresarios con crédito,57,11.2,2487.06,tratamiento,0,1
+S05688,Gualaceo,Socios pasivos,41,4.8,152.56,control,0,0
+S06343,Machala,Socios pasivos,54,1.9,1138.37,control,0,1
+S00130,Cuenca Totoracocha,Microempresarios con crédito,44,3.8,488.99,control,0,0
+S01102,Cuenca Centro,Socios pasivos,45,6.2,79.86,control,0,0
+S00551,Cuenca Totoracocha,Socios pasivos,34,3.5,16.47,tratamiento,1,0
+S00200,Azogues,Digitales jóvenes,32,2.3,273.83,tratamiento,0,0
+S04666,Azogues,Ahorristas tradicionales,45,7.4,641.66,tratamiento,0,0
+S06064,Cuenca Totoracocha,Digitales jóvenes,24,2.7,739.5,tratamiento,0,1
+S02035,Cuenca Centro,Microempresarios con crédito,68,10.3,2779.98,control,0,0
+S02391,Azogues,Socios pasivos,40,6.4,27.19,tratamiento,0,0
+S06158,Azogues,Digitales jóvenes,35,3.1,287.61,control,0,1
+S00082,Cuenca Centro,Microempresarios con crédito,61,10.4,1880.67,tratamiento,1,0
+S02378,Macas,Socios pasivos,35,2.3,88.66,control,0,0
+S01409,Machala,Digitales jóvenes,48,2.5,4420.37,tratamiento,0,0
+S06211,Cuenca Centro,Ahorristas tradicionales,52,5.3,5512.76,control,0,1
+S06037,Loja,Digitales jóvenes,24,1.2,560.18,control,0,1
+S01937,Loja,Digitales jóvenes,27,2.7,1319.25,tratamiento,1,0
+S05193,Cuenca Centro,Socios pasivos,33,3.3,114.44,control,0,0
+S06200,Cuenca Centro,Ahorristas tradicionales,60,9.8,3057.94,control,0,1
+S06090,Cuenca Centro,Digitales jóvenes,40,2.8,845.43,tratamiento,0,1
+S06234,Cuenca Centro,Socios pasivos,31,1.3,86.95,control,0,1
+S02748,Loja,Digitales jóvenes,28,2.0,492.98,tratamiento,1,0
+S06163,Loja,Ahorristas tradicionales,52,5.3,1622.97,tratamiento,0,1
+S06069,Machala,Socios pasivos,43,1.9,120.02,control,0,1
+S03672,Loja,Ahorristas tradicionales,53,9.2,2673.48,control,0,0
+S02934,Loja,Digitales jóvenes,27,1.5,282.17,tratamiento,0,0
+S04365,Machala,Socios pasivos,54,1.3,485.67,tratamiento,0,0
+S00102,Cuenca Centro,Ahorristas tradicionales,50,21.1,3562.66,control,0,0
+S01936,Loja,Digitales jóvenes,27,1.6,2081.36,control,0,0
+S06232,Macas,Socios pasivos,41,6.8,32.34,control,0,1
+S02541,Loja,Socios pasivos,43,1.3,52.73,tratamiento,0,0
+S01741,Gualaceo,Socios pasivos,41,5.6,99.54,control,0,0
+S04082,Cañar,Socios pasivos,37,4.7,117.25,control,0,0
+S01746,Machala,Socios pasivos,33,3.4,55.15,control,0,0
+S03595,Gualaceo,Digitales jóvenes,29,5.9,834.0,tratamiento,1,0
+S04963,Cuenca Centro,Socios pasivos,38,1.2,1032.76,tratamiento,0,0
+S03563,Loja,Digitales jóvenes,19,0.5,1231.92,tratamiento,0,0
+S03400,Cañar,Socios pasivos,41,0.7,96.3,tratamiento,0,0
+S06177,Cuenca Centro,Socios pasivos,34,8.1,206.63,tratamiento,0,1
+S03820,Loja,Ahorristas tradicionales,56,8.8,2638.19,control,0,0
+S04619,Cuenca Centro,Ahorristas tradicionales,38,5.1,2259.73,tratamiento,1,0
+S00286,Cuenca Centro,Socios pasivos,40,0.5,210.15,control,0,0
+S01355,Cuenca Centro,Microempresarios con crédito,73,9.2,1557.01,tratamiento,0,0
+S02989,Machala,Microempresarios con crédito,49,3.2,625.83,tratamiento,0,0
+S01981,Cuenca Centro,Socios pasivos,29,1.9,109.54,tratamiento,0,0
+S03507,Cuenca Totoracocha,Microempresarios con crédito,61,12.2,252.75,control,0,0
+S04033,Cuenca Centro,Microempresarios con crédito,47,6.1,1841.99,control,0,0
+S02292,Macas,Digitales jóvenes,33,1.7,2722.68,control,0,0
+S01023,Cuenca Centro,Ahorristas tradicionales,51,5.3,4708.23,tratamiento,1,0
+S05355,Azogues,Ahorristas tradicionales,48,2.6,4952.23,control,0,0
+S06329,Cuenca Centro,Socios pasivos,32,5.0,239.07,tratamiento,0,1
+S03632,Machala,Digitales jóvenes,42,3.1,139.98,tratamiento,0,0
+S02839,Gualaceo,Digitales jóvenes,19,0.5,1137.63,tratamiento,1,0
+S03267,Cuenca Centro,Socios pasivos,48,1.5,275.6,control,0,0
+S00113,Machala,Microempresarios con crédito,50,11.3,4363.24,control,0,0
+S04497,Loja,Digitales jóvenes,19,0.5,857.11,tratamiento,0,0
+S06282,Loja,Socios pasivos,34,2.6,124.85,control,0,1
+S03670,Gualaceo,Digitales jóvenes,38,1.6,1386.05,tratamiento,0,0
+S06292,Machala,Digitales jóvenes,19,0.5,171.24,control,0,1
+S04435,Machala,Microempresarios con crédito,60,4.9,6872.71,tratamiento,1,0
+S05506,Cuenca Centro,Digitales jóvenes,38,2.8,1479.28,tratamiento,1,0
+S04422,Azogues,Socios pasivos,45,4.9,100.61,control,0,0
+S05631,Cuenca Centro,Socios pasivos,60,4.3,2796.57,control,0,0
+S03398,Azogues,Socios pasivos,37,0.8,238.37,tratamiento,1,0
+S01422,Machala,Digitales jóvenes,28,3.7,581.1,tratamiento,1,0
+S04321,Gualaceo,Ahorristas tradicionales,61,12.7,3202.13,tratamiento,1,0
+S00711,Macas,Ahorristas tradicionales,55,10.3,7880.62,control,0,0
+S01886,Cañar,Microempresarios con crédito,57,1.4,1111.34,control,0,0
+S05758,Cuenca Centro,Digitales jóvenes,19,0.5,640.27,control,0,0
+S00292,Cuenca Centro,Digitales jóvenes,33,0.8,1824.1,control,0,0
+S04243,Cañar,Socios pasivos,61,3.1,38.19,tratamiento,1,0
+S03253,Macas,Digitales jóvenes,19,0.5,455.65,control,0,0
+S05370,Cuenca Centro,Digitales jóvenes,23,0.9,443.86,tratamiento,0,0
+S00788,Azogues,Socios pasivos,24,4.8,304.05,control,0,0
+S06279,Cañar,Digitales jóvenes,22,3.5,1846.57,control,0,1
+S02935,Loja,Microempresarios con crédito,58,14.0,6641.56,tratamiento,1,0
+S06278,Cañar,Microempresarios con crédito,33,4.6,3531.21,control,0,1
+S02597,Cuenca Centro,Digitales jóvenes,34,0.5,1668.03,control,0,0
+S06377,Cuenca Centro,Digitales jóvenes,19,0.5,1411.34,tratamiento,0,1
+S03884,Cañar,Socios pasivos,30,6.3,41.8,tratamiento,1,0
+S03901,Macas,Ahorristas tradicionales,65,8.7,12679.87,tratamiento,1,0
+S00535,Loja,Socios pasivos,54,9.4,311.93,control,0,0
+S04466,Azogues,Ahorristas tradicionales,57,2.1,3543.43,tratamiento,0,0
+S00520,Cañar,Microempresarios con crédito,64,19.0,2233.8,tratamiento,0,0
+S06141,Machala,Socios pasivos,44,6.8,42.42,tratamiento,0,1
+S02103,Cuenca Centro,Microempresarios con crédito,59,5.2,3191.73,control,0,0
+S01980,Cuenca Centro,Ahorristas tradicionales,62,29.3,7925.07,tratamiento,0,0
+S03939,Cuenca Totoracocha,Microempresarios con crédito,52,15.5,792.26,tratamiento,1,0
+S01726,Azogues,Microempresarios con crédito,34,8.0,692.59,control,0,0
+S01829,Cuenca Centro,Digitales jóvenes,41,2.6,1420.23,tratamiento,0,0
+S01323,Machala,Ahorristas tradicionales,66,3.3,3003.69,tratamiento,0,0
+S03151,Macas,Socios pasivos,34,2.0,136.91,tratamiento,0,0
+S01079,Macas,Ahorristas tradicionales,59,13.0,5856.7,tratamiento,1,0
+S00516,Cuenca Centro,Socios pasivos,34,3.2,332.96,tratamiento,0,0
+S05166,Gualaceo,Microempresarios con crédito,56,6.7,4995.71,control,0,0
+S06235,Azogues,Digitales jóvenes,33,2.6,3494.5,tratamiento,1,1
+S06011,Loja,Digitales jóvenes,19,0.5,598.22,control,0,1
+S03714,Cuenca Totoracocha,Socios pasivos,68,9.7,33.81,control,0,0
+S01046,Cuenca Centro,Digitales jóvenes,32,3.5,301.01,tratamiento,1,0
+S05985,Cuenca Centro,Digitales jóvenes,30,3.2,431.36,control,0,0
+S04679,Cuenca Centro,Socios pasivos,45,3.2,21.91,control,0,0
+S00757,Gualaceo,Socios pasivos,33,9.1,93.31,control,0,0
+S02392,Cuenca Totoracocha,Microempresarios con crédito,43,10.8,1416.37,tratamiento,1,0
+S00364,Loja,Socios pasivos,56,1.7,133.72,control,0,0
+S00063,Cuenca Centro,Digitales jóvenes,33,4.5,731.57,control,0,0
+S00349,Cuenca Totoracocha,Ahorristas tradicionales,56,22.6,6757.42,tratamiento,0,0
+S03587,Machala,Socios pasivos,55,2.8,168.28,tratamiento,0,0
+S04904,Azogues,Socios pasivos,42,9.3,369.78,tratamiento,0,0
+S05122,Gualaceo,Socios pasivos,47,2.0,155.0,tratamiento,0,0
+S06253,Azogues,Microempresarios con crédito,65,6.3,988.25,tratamiento,0,1
+S06342,Loja,Digitales jóvenes,24,1.2,3804.89,control,0,1
+S04920,Macas,Digitales jóvenes,43,2.7,2280.08,control,0,0
+S01283,Macas,Socios pasivos,45,3.0,298.53,control,0,0
+S05684,Machala,Digitales jóvenes,25,0.8,2153.87,tratamiento,1,0
+S04716,Cuenca Totoracocha,Ahorristas tradicionales,62,8.7,2886.13,tratamiento,0,0
+S06311,Macas,Digitales jóvenes,35,1.1,3516.1,control,0,1
+S04231,Cuenca Centro,Digitales jóvenes,31,2.3,217.11,tratamiento,0,0
+S00368,Gualaceo,Microempresarios con crédito,61,8.5,2502.77,control,0,0
+S02738,Cañar,Microempresarios con crédito,56,4.2,2142.02,tratamiento,0,0
+S01872,Machala,Socios pasivos,42,3.8,430.66,control,0,0
+S00147,Azogues,Ahorristas tradicionales,45,2.7,4513.05,control,0,0
+S05102,Loja,Microempresarios con crédito,44,5.9,1027.63,tratamiento,0,0
+S05196,Loja,Socios pasivos,30,5.3,504.31,control,0,0
+S01921,Macas,Socios pasivos,52,3.4,211.01,control,0,0
+S06239,Cuenca Totoracocha,Socios pasivos,44,1.2,175.41,tratamiento,0,1
+S03936,Loja,Socios pasivos,33,1.2,136.87,control,0,0
+S01126,Loja,Ahorristas tradicionales,38,13.7,4812.05,tratamiento,1,0
+S01868,Macas,Digitales jóvenes,36,0.4,913.32,tratamiento,1,0
+S06178,Loja,Microempresarios con crédito,48,3.4,818.76,control,0,1
+S04380,Cuenca Centro,Microempresarios con crédito,44,2.8,3079.81,tratamiento,1,0
+S03506,Loja,Ahorristas tradicionales,48,12.6,4903.35,tratamiento,0,0
+S05548,Machala,Socios pasivos,51,2.9,503.35,tratamiento,0,0
+S00659,Cuenca Totoracocha,Socios pasivos,45,4.4,73.15,control,0,0
+S03313,Cuenca Centro,Socios pasivos,43,6.9,108.73,tratamiento,1,0
+S06170,Cuenca Totoracocha,Socios pasivos,26,3.3,647.9,control,0,1
+S05753,Loja,Ahorristas tradicionales,48,5.5,9381.64,control,0,0
+S00297,Gualaceo,Ahorristas tradicionales,65,12.5,7550.31,control,0,0
+S06102,Gualaceo,Digitales jóvenes,24,1.6,2915.61,tratamiento,0,1
+S03922,Macas,Microempresarios con crédito,30,5.8,2001.62,control,0,0
+S04058,Macas,Digitales jóvenes,41,2.4,185.13,control,0,0
+S05424,Cuenca Totoracocha,Microempresarios con crédito,35,7.5,1347.4,control,0,0
+S06025,Cuenca Centro,Digitales jóvenes,20,0.5,650.55,control,0,1
+S02891,Cuenca Centro,Digitales jóvenes,33,0.5,4100.99,tratamiento,0,0
+S05491,Cuenca Totoracocha,Microempresarios con crédito,68,4.9,2584.04,tratamiento,0,0
+S02538,Cañar,Socios pasivos,57,1.2,917.4,tratamiento,0,0
+S03605,Cañar,Socios pasivos,19,0.5,1206.41,control,0,0
+S06015,Azogues,Socios pasivos,42,5.2,283.3,tratamiento,0,1
+S04181,Azogues,Ahorristas tradicionales,53,15.7,1840.76,tratamiento,1,0
+S02971,Cuenca Centro,Socios pasivos,38,3.8,166.61,tratamiento,0,0
+S03386,Machala,Socios pasivos,35,5.9,446.99,tratamiento,1,0
+S02101,Gualaceo,Digitales jóvenes,19,0.5,1123.49,tratamiento,0,0
+S04574,Azogues,Socios pasivos,63,7.1,258.93,tratamiento,0,0
+S03727,Cuenca Totoracocha,Digitales jóvenes,33,2.8,737.23,control,0,0
+S00622,Machala,Socios pasivos,22,3.5,111.49,control,0,0
+S06167,Gualaceo,Digitales jóvenes,55,0.8,1094.21,tratamiento,0,1
+S06098,Cuenca Centro,Digitales jóvenes,32,0.7,3132.85,control,0,1
+S05206,Azogues,Digitales jóvenes,30,3.1,2282.56,control,0,0
+S04900,Cañar,Socios pasivos,46,3.9,142.47,control,0,0
+S03165,Cuenca Totoracocha,Ahorristas tradicionales,68,12.0,1683.75,control,0,0
+S00490,Cuenca Totoracocha,Ahorristas tradicionales,51,9.3,6638.05,control,0,0
+S04853,Gualaceo,Digitales jóvenes,40,1.0,828.32,control,0,0
+S01751,Macas,Microempresarios con crédito,56,13.7,3384.28,tratamiento,0,0
+S06070,Loja,Microempresarios con crédito,53,14.5,2489.09,tratamiento,0,1
+S05808,Gualaceo,Ahorristas tradicionales,53,15.5,1414.8,control,0,0
+S05910,Loja,Digitales jóvenes,31,3.5,1938.92,control,0,0
+S01088,Azogues,Ahorristas tradicionales,66,10.5,2598.99,tratamiento,0,0
+S05523,Cuenca Centro,Microempresarios con crédito,36,5.6,436.79,control,0,0
+S04165,Cuenca Totoracocha,Socios pasivos,49,5.4,478.75,tratamiento,0,0
+S04685,Loja,Ahorristas tradicionales,57,14.7,8487.53,control,0,0
+S01031,Loja,Ahorristas tradicionales,53,12.1,16340.98,tratamiento,0,0
+S06249,Cuenca Totoracocha,Socios pasivos,19,0.5,88.03,tratamiento,0,1
+S02965,Loja,Microempresarios con crédito,34,11.6,1679.24,tratamiento,1,0
+S05427,Cuenca Centro,Digitales jóvenes,26,4.2,1800.62,tratamiento,0,0
+S06173,Loja,Digitales jóvenes,26,2.4,545.89,control,0,1
+S00988,Machala,Socios pasivos,39,1.4,169.53,tratamiento,0,0
+S03946,Azogues,Microempresarios con crédito,39,3.1,507.97,control,0,0
+S06093,Loja,Digitales jóvenes,19,0.5,1285.9,control,0,1
+S01766,Gualaceo,Socios pasivos,41,4.4,77.64,tratamiento,1,0
+S00660,Machala,Socios pasivos,56,6.2,84.02,control,0,0
+S05020,Cuenca Centro,Ahorristas tradicionales,41,11.4,2066.34,tratamiento,1,0
+S06088,Azogues,Socios pasivos,45,6.8,52.89,control,0,1
+S04745,Cuenca Centro,Socios pasivos,21,2.5,796.97,control,0,0
+S05152,Machala,Digitales jóvenes,24,1.1,3197.33,tratamiento,1,0
+S06099,Azogues,Digitales jóvenes,19,0.5,1123.97,tratamiento,0,1
+S05877,Gualaceo,Digitales jóvenes,21,2.5,492.49,control,0,0
+S04898,Gualaceo,Digitales jóvenes,25,1.8,540.96,tratamiento,0,0
+S03948,Gualaceo,Digitales jóvenes,19,0.5,1498.57,tratamiento,1,0
+S06172,Cuenca Totoracocha,Digitales jóvenes,30,1.9,762.92,tratamiento,0,1
+S06263,Gualaceo,Socios pasivos,35,2.0,208.44,tratamiento,0,1
+S06008,Machala,Digitales jóvenes,31,0.8,364.43,tratamiento,0,1
+S02345,Azogues,Socios pasivos,37,2.6,123.54,control,0,0
+S00202,Cuenca Centro,Microempresarios con crédito,36,2.2,4394.16,tratamiento,0,0
+S05094,Loja,Ahorristas tradicionales,42,16.7,2057.54,tratamiento,0,0
+S05587,Macas,Digitales jóvenes,33,2.7,527.75,control,0,0
+S02093,Machala,Socios pasivos,25,3.1,44.73,control,0,0
+S04370,Loja,Socios pasivos,45,1.8,873.89,tratamiento,0,0
+S02988,Cañar,Ahorristas tradicionales,41,21.0,2493.85,control,0,0
+S03931,Gualaceo,Ahorristas tradicionales,69,19.6,2867.93,tratamiento,1,0
+S05138,Gualaceo,Ahorristas tradicionales,52,7.5,17181.86,tratamiento,1,0
+S06286,Azogues,Digitales jóvenes,25,5.5,262.98,control,0,1
+S01036,Cuenca Centro,Socios pasivos,23,4.5,59.42,control,0,0
+S01269,Cañar,Socios pasivos,48,11.7,119.05,tratamiento,0,0
+S04127,Loja,Microempresarios con crédito,55,4.4,5965.21,tratamiento,1,0
+S05429,Cuenca Centro,Socios pasivos,47,3.3,492.81,control,0,0
+S04935,Loja,Ahorristas tradicionales,62,16.5,5362.36,control,0,0
+S06180,Cuenca Centro,Socios pasivos,34,4.0,48.24,control,0,1
+S00301,Macas,Microempresarios con crédito,51,3.9,1376.79,tratamiento,0,0
+S02096,Azogues,Socios pasivos,47,2.0,172.19,tratamiento,0,0
+S04686,Machala,Socios pasivos,41,7.5,31.64,control,0,0
+S02533,Cuenca Centro,Microempresarios con crédito,44,12.8,4586.09,tratamiento,1,0
+S06296,Machala,Microempresarios con crédito,46,3.5,2339.74,control,0,1
+S06068,Cuenca Centro,Digitales jóvenes,27,7.6,477.99,control,0,1
+S03628,Cuenca Totoracocha,Digitales jóvenes,27,1.4,129.3,control,0,0
+S00590,Azogues,Digitales jóvenes,21,0.6,1064.07,tratamiento,1,0
+S02121,Loja,Ahorristas tradicionales,60,5.8,825.06,tratamiento,1,0
+S06125,Azogues,Digitales jóvenes,35,1.9,763.33,tratamiento,0,1
+S04808,Loja,Socios pasivos,56,2.8,947.25,tratamiento,0,0
+S03133,Cañar,Socios pasivos,34,2.4,114.75,tratamiento,0,0
+S01590,Gualaceo,Socios pasivos,30,0.8,37.4,control,0,0
+S06052,Loja,Digitales jóvenes,24,2.3,859.0,tratamiento,0,1
+S03417,Cuenca Totoracocha,Microempresarios con crédito,53,5.5,4960.57,tratamiento,0,0
+S05417,Loja,Digitales jóvenes,24,1.5,1146.72,tratamiento,0,0
+S02148,Cuenca Centro,Socios pasivos,41,3.4,80.15,tratamiento,1,0
+S04567,Machala,Socios pasivos,19,0.5,198.3,control,0,0
+S05302,Machala,Socios pasivos,59,4.3,2749.89,control,0,0
+S03049,Azogues,Microempresarios con crédito,47,3.2,3358.51,control,0,0
+S05766,Cuenca Centro,Ahorristas tradicionales,50,17.2,7543.74,tratamiento,0,0
+S05155,Macas,Digitales jóvenes,29,0.6,2648.51,control,0,0
+S05288,Azogues,Microempresarios con crédito,56,9.9,1427.19,control,0,0
+S03660,Gualaceo,Socios pasivos,51,4.3,131.51,control,0,0
+S00952,Cuenca Totoracocha,Microempresarios con crédito,49,15.3,1848.03,tratamiento,0,0
+S06348,Cuenca Centro,Microempresarios con crédito,40,3.5,2668.4,control,0,1
+S02838,Cuenca Totoracocha,Ahorristas tradicionales,58,7.7,3369.63,tratamiento,1,0
+S01373,Cañar,Ahorristas tradicionales,62,11.1,7248.45,tratamiento,0,0
+S03088,Cuenca Centro,Socios pasivos,35,2.9,139.35,control,0,0
+S03868,Azogues,Ahorristas tradicionales,60,13.1,1320.44,tratamiento,1,0
+S06285,Loja,Socios pasivos,36,3.4,59.19,tratamiento,0,1
+S06257,Cuenca Centro,Socios pasivos,57,6.8,47.27,tratamiento,0,1
+S02549,Macas,Microempresarios con crédito,32,6.5,513.92,tratamiento,0,0
+S06214,Azogues,Socios pasivos,38,1.9,396.88,control,0,1
+S04527,Azogues,Digitales jóvenes,21,2.5,455.3,control,0,0
+S06289,Machala,Digitales jóvenes,39,2.7,1196.51,control,0,1
+S01910,Cuenca Centro,Ahorristas tradicionales,60,10.3,4509.09,control,0,0
+S01288,Loja,Ahorristas tradicionales,69,13.7,743.17,control,0,0
+S03834,Cuenca Centro,Ahorristas tradicionales,64,8.0,2316.5,control,0,0
+S05987,Machala,Ahorristas tradicionales,60,15.7,1166.34,tratamiento,1,0
+S00152,Cuenca Totoracocha,Digitales jóvenes,27,3.4,317.96,control,0,0
+S04005,Loja,Socios pasivos,33,6.7,1097.77,control,0,0
+S04282,Gualaceo,Digitales jóvenes,27,5.1,2144.32,control,0,0
+S05828,Cuenca Centro,Digitales jóvenes,22,0.8,1102.93,control,0,0
+S05277,Machala,Microempresarios con crédito,47,1.4,4726.61,tratamiento,0,0
+S00614,Azogues,Microempresarios con crédito,27,8.5,438.85,control,0,0
+S03674,Macas,Socios pasivos,44,2.3,119.18,control,0,0
+S03419,Cuenca Centro,Digitales jóvenes,37,1.4,1206.06,tratamiento,0,0
+S06216,Azogues,Digitales jóvenes,20,1.5,3191.96,tratamiento,1,1
+S06056,Machala,Digitales jóvenes,23,1.0,2427.46,tratamiento,0,1
+S02087,Azogues,Digitales jóvenes,25,2.8,882.06,tratamiento,1,0
+S02949,Cuenca Centro,Microempresarios con crédito,40,5.9,8140.01,tratamiento,1,0
+S06323,Azogues,Socios pasivos,53,5.1,13.41,control,0,1
+S06322,Cuenca Centro,Socios pasivos,19,0.5,201.1,control,0,1
+S05801,Machala,Socios pasivos,50,2.9,544.88,tratamiento,1,0
+S03580,Loja,Digitales jóvenes,35,1.0,384.64,tratamiento,0,0
+S01113,Cuenca Centro,Digitales jóvenes,19,0.5,381.06,control,0,0
+S00014,Loja,Socios pasivos,41,3.8,370.26,tratamiento,0,0
+S03617,Cuenca Centro,Digitales jóvenes,22,0.6,652.59,tratamiento,0,0
+S04747,Loja,Digitales jóvenes,24,1.5,245.28,tratamiento,1,0
+S03254,Machala,Ahorristas tradicionales,56,25.8,1199.52,tratamiento,0,0
+S06268,Cuenca Totoracocha,Digitales jóvenes,30,1.4,1866.85,control,0,1
+S05610,Macas,Digitales jóvenes,34,1.5,742.22,tratamiento,0,0
+S02825,Cuenca Centro,Socios pasivos,24,2.5,973.8,tratamiento,1,0
+S00007,Cuenca Centro,Socios pasivos,43,4.9,41.72,control,0,0
+S01548,Cañar,Socios pasivos,43,7.1,231.31,tratamiento,1,0
+S02237,Machala,Ahorristas tradicionales,55,11.0,2033.76,control,0,0
+S04950,Cuenca Centro,Digitales jóvenes,27,2.4,908.16,tratamiento,0,0
+S06306,Cuenca Totoracocha,Digitales jóvenes,31,1.9,2030.15,control,0,1
+S05369,Cuenca Centro,Digitales jóvenes,22,1.6,934.41,tratamiento,0,0
+S06283,Gualaceo,Digitales jóvenes,31,4.8,513.62,control,0,1
+S03031,Loja,Socios pasivos,42,1.5,50.94,control,0,0
+S01286,Cuenca Centro,Digitales jóvenes,42,3.6,2162.12,tratamiento,1,0
+S00749,Azogues,Digitales jóvenes,29,0.9,1115.78,tratamiento,0,0
+S04410,Loja,Digitales jóvenes,53,2.2,3908.68,tratamiento,0,0
+S04456,Azogues,Digitales jóvenes,56,1.1,1767.95,control,0,0
+S05146,Machala,Socios pasivos,45,5.0,147.7,tratamiento,1,0
+S06065,Loja,Socios pasivos,30,11.4,110.75,control,0,1
+S01166,Azogues,Socios pasivos,42,2.7,113.02,control,0,0
+S00509,Cañar,Digitales jóvenes,24,2.5,732.75,control,0,0
+S06031,Loja,Digitales jóvenes,30,0.7,573.9,control,0,1
+S05888,Gualaceo,Socios pasivos,29,5.5,185.72,tratamiento,0,0
+S06136,Machala,Digitales jóvenes,20,1.5,810.49,tratamiento,0,1
+S03532,Cuenca Centro,Microempresarios con crédito,58,9.9,646.47,control,0,0
+S02248,Machala,Microempresarios con crédito,52,8.6,3122.4,tratamiento,1,0
+S05013,Azogues,Socios pasivos,31,8.8,454.68,tratamiento,0,0
+S06152,Cuenca Centro,Digitales jóvenes,25,2.8,903.24,tratamiento,0,1
+S04425,Cuenca Totoracocha,Socios pasivos,37,5.5,201.59,tratamiento,0,0
+S06079,Gualaceo,Ahorristas tradicionales,69,16.3,774.78,tratamiento,0,1
+S00341,Loja,Socios pasivos,40,2.6,322.97,control,0,0
+S02246,Loja,Digitales jóvenes,19,0.5,6578.19,tratamiento,1,0
+S04540,Cuenca Centro,Socios pasivos,46,2.5,353.46,tratamiento,1,0
+S04201,Cuenca Totoracocha,Socios pasivos,39,2.2,75.04,control,0,0
+S04239,Loja,Digitales jóvenes,28,2.9,490.99,tratamiento,1,0
+S05677,Cuenca Totoracocha,Digitales jóvenes,31,0.6,1017.04,control,0,0
+S01206,Cuenca Totoracocha,Ahorristas tradicionales,49,6.1,9039.78,tratamiento,0,0
+S04141,Azogues,Digitales jóvenes,35,1.8,8390.29,control,0,0
+S06060,Cuenca Centro,Digitales jóvenes,26,0.9,2035.94,tratamiento,0,1
+S05738,Macas,Microempresarios con crédito,39,4.3,1370.21,control,0,0
+S02948,Macas,Digitales jóvenes,19,0.5,249.24,tratamiento,0,0
+S00475,Azogues,Digitales jóvenes,29,1.7,361.61,tratamiento,0,0
+S00537,Loja,Digitales jóvenes,29,6.2,813.82,control,0,0
+S05086,Machala,Ahorristas tradicionales,71,7.9,2337.96,tratamiento,1,0
+S01744,Machala,Socios pasivos,32,8.1,373.6,control,0,0
+S06217,Cuenca Totoracocha,Socios pasivos,41,1.8,128.56,control,0,1
+S00918,Cuenca Centro,Socios pasivos,49,6.0,65.35,control,0,0
+S03337,Loja,Ahorristas tradicionales,50,31.5,1135.33,tratamiento,0,0
+S02304,Machala,Socios pasivos,53,2.8,818.76,tratamiento,0,0
+S05323,Cuenca Totoracocha,Socios pasivos,35,10.0,112.07,tratamiento,1,0
+S06144,Cuenca Centro,Digitales jóvenes,19,0.5,689.03,control,0,1
+S04504,Cuenca Totoracocha,Socios pasivos,25,1.8,60.46,control,0,0
+S02818,Cuenca Centro,Digitales jóvenes,38,5.0,2796.88,control,0,0
+S02870,Loja,Digitales jóvenes,54,5.1,608.47,tratamiento,0,0
+S00050,Macas,Digitales jóvenes,31,4.1,822.14,control,0,0
+S04478,Azogues,Socios pasivos,46,6.4,201.76,control,0,0
+S05626,Macas,Digitales jóvenes,30,1.9,1267.76,control,0,0
+S04727,Cuenca Totoracocha,Microempresarios con crédito,34,5.0,3444.93,tratamiento,0,0
+S03603,Loja,Digitales jóvenes,19,0.5,2635.96,control,0,0
+S00468,Cuenca Centro,Microempresarios con crédito,36,1.6,2462.62,tratamiento,1,0
+S01331,Cuenca Totoracocha,Socios pasivos,46,1.6,125.38,control,0,0
+S03310,Cuenca Totoracocha,Socios pasivos,30,2.9,65.91,control,0,0
+S05719,Cuenca Centro,Ahorristas tradicionales,57,16.0,3989.99,control,0,0
+S05261,Loja,Digitales jóvenes,30,1.4,1762.11,control,0,0
+S06274,Cuenca Centro,Ahorristas tradicionales,57,12.6,5572.62,control,0,1
+S05081,Machala,Socios pasivos,28,9.3,119.72,control,0,0
+S03185,Machala,Socios pasivos,46,5.7,112.49,control,0,0
+S06220,Loja,Digitales jóvenes,31,4.2,360.66,tratamiento,0,1
+S05747,Machala,Ahorristas tradicionales,37,6.8,3521.3,control,0,0
+S03723,Macas,Socios pasivos,24,5.5,56.35,tratamiento,0,0
+S04103,Cuenca Totoracocha,Socios pasivos,50,2.8,243.88,tratamiento,0,0
+S02007,Cuenca Totoracocha,Digitales jóvenes,30,2.8,3404.34,tratamiento,0,0
+S05188,Azogues,Digitales jóvenes,30,2.9,2367.28,control,0,0
+S04012,Azogues,Socios pasivos,34,4.0,60.33,control,0,0
+S05363,Macas,Socios pasivos,39,11.1,124.44,control,0,0
+S00721,Loja,Socios pasivos,39,1.9,207.59,tratamiento,1,0
+S01347,Gualaceo,Digitales jóvenes,31,4.1,327.46,control,0,0
+S06016,Machala,Digitales jóvenes,29,3.6,5666.65,control,0,1
+S00466,Cuenca Centro,Ahorristas tradicionales,51,11.5,1546.12,tratamiento,1,0
+S04210,Machala,Socios pasivos,28,4.4,54.68,tratamiento,1,0
+S05704,Machala,Socios pasivos,46,4.1,98.64,tratamiento,0,0
+S03907,Cuenca Totoracocha,Digitales jóvenes,19,0.5,178.7,tratamiento,1,0
+S00921,Cuenca Totoracocha,Digitales jóvenes,38,0.7,334.07,tratamiento,0,0
+S05290,Cuenca Centro,Microempresarios con crédito,51,2.2,2040.08,control,0,0
+S04579,Cuenca Totoracocha,Socios pasivos,41,5.2,376.93,control,0,0
+S06376,Loja,Digitales jóvenes,21,1.0,292.51,tratamiento,0,1
+S06335,Azogues,Ahorristas tradicionales,45,15.0,11047.41,control,0,1
+S01545,Machala,Ahorristas tradicionales,50,3.6,36503.95,tratamiento,0,0
+S04092,Cuenca Centro,Socios pasivos,35,6.3,45.91,tratamiento,1,0
+S06023,Cañar,Ahorristas tradicionales,48,9.8,4097.58,tratamiento,0,1
+S05161,Cañar,Socios pasivos,48,7.4,165.56,tratamiento,1,0
+S03598,Cuenca Centro,Socios pasivos,38,1.3,201.73,control,0,0
+S05771,Cuenca Totoracocha,Digitales jóvenes,19,0.5,804.18,control,0,0
+S05133,Loja,Socios pasivos,32,3.7,129.78,tratamiento,0,0
+S01310,Cuenca Totoracocha,Digitales jóvenes,32,3.2,180.89,tratamiento,0,0
+S04753,Azogues,Digitales jóvenes,31,2.4,1753.11,control,0,0
+S03731,Cuenca Totoracocha,Digitales jóvenes,34,2.5,1012.74,tratamiento,1,0
+S00056,Cuenca Totoracocha,Microempresarios con crédito,43,3.6,1375.14,tratamiento,0,0
+S05617,Gualaceo,Microempresarios con crédito,45,7.6,626.18,tratamiento,0,0
+S05674,Loja,Socios pasivos,32,3.2,149.32,tratamiento,1,0
+S03874,Cuenca Totoracocha,Microempresarios con crédito,47,6.5,2003.05,tratamiento,1,0
+S01190,Macas,Ahorristas tradicionales,52,17.9,24790.91,control,0,0
+S01896,Cuenca Centro,Socios pasivos,47,4.9,205.62,control,0,0
+S02925,Cuenca Totoracocha,Ahorristas tradicionales,45,21.9,11123.68,tratamiento,0,0
+S06288,Cuenca Centro,Microempresarios con crédito,48,6.4,4238.16,tratamiento,0,1
+S06030,Azogues,Socios pasivos,26,0.5,101.31,control,0,1
+S03205,Azogues,Digitales jóvenes,37,0.7,404.93,tratamiento,1,0
+S04506,Machala,Ahorristas tradicionales,59,19.8,4363.38,tratamiento,0,0
+S01732,Loja,Ahorristas tradicionales,57,15.0,7176.92,control,0,0
+S00854,Cañar,Digitales jóvenes,33,1.0,2352.11,tratamiento,0,0
+S05237,Macas,Ahorristas tradicionales,49,24.9,15844.56,tratamiento,1,0
+S01424,Loja,Socios pasivos,28,3.8,241.34,control,0,0
+S00170,Cañar,Digitales jóvenes,30,3.2,2124.55,control,0,0
+S01359,Gualaceo,Socios pasivos,36,2.4,88.0,control,0,0
+S04172,Machala,Socios pasivos,24,1.1,629.07,tratamiento,0,0
+S01699,Cuenca Totoracocha,Ahorristas tradicionales,69,12.4,7073.11,control,0,0
+S03626,Loja,Socios pasivos,38,3.1,56.04,tratamiento,0,0
+S00343,Cuenca Totoracocha,Ahorristas tradicionales,62,16.1,57562.82,control,0,0
+S04442,Cañar,Ahorristas tradicionales,62,2.0,20195.4,tratamiento,0,0
+S06174,Machala,Digitales jóvenes,26,0.7,6789.98,tratamiento,0,1
+S01569,Azogues,Microempresarios con crédito,37,15.6,1237.67,control,0,0
+S03161,Azogues,Digitales jóvenes,42,2.7,584.98,tratamiento,1,0
+S04705,Macas,Socios pasivos,36,5.3,921.05,tratamiento,0,0
+S00229,Macas,Ahorristas tradicionales,34,6.8,897.48,control,0,0
+S00692,Macas,Microempresarios con crédito,53,8.1,693.97,tratamiento,1,0
+S04843,Machala,Socios pasivos,51,8.7,43.16,control,0,0
+S03366,Machala,Digitales jóvenes,40,4.2,986.05,tratamiento,1,0
+S06018,Loja,Ahorristas tradicionales,59,25.7,2570.39,control,0,1
+S01077,Macas,Digitales jóvenes,31,1.9,592.66,tratamiento,0,0
+S02894,Cuenca Totoracocha,Socios pasivos,30,4.7,219.53,tratamiento,1,0
+S05852,Cañar,Digitales jóvenes,50,3.4,3090.77,tratamiento,0,0
+S01866,Azogues,Socios pasivos,38,7.3,475.6,tratamiento,1,0
+S06287,Cuenca Centro,Ahorristas tradicionales,52,2.7,1816.35,control,0,1
+S06207,Azogues,Microempresarios con crédito,62,14.5,7524.69,control,0,1
+S00977,Loja,Socios pasivos,31,3.6,58.01,control,0,0
+S02318,Macas,Digitales jóvenes,26,3.8,1085.96,control,0,0
+S00151,Loja,Socios pasivos,30,4.0,118.19,control,0,0
+S00603,Cuenca Totoracocha,Digitales jóvenes,33,1.9,2502.53,tratamiento,0,0
+S06372,Cañar,Digitales jóvenes,19,0.5,3202.67,tratamiento,0,1
+S06156,Macas,Microempresarios con crédito,76,14.5,1083.87,tratamiento,0,1
+S00148,Cuenca Totoracocha,Digitales jóvenes,35,1.0,1839.22,tratamiento,1,0
+S01544,Machala,Microempresarios con crédito,25,6.5,1538.96,control,0,0
+S00143,Machala,Ahorristas tradicionales,73,2.8,5668.98,tratamiento,1,0
+S02589,Cuenca Centro,Digitales jóvenes,29,4.3,845.68,control,0,0
+S04227,Cuenca Centro,Ahorristas tradicionales,57,14.5,4425.5,control,0,0
+S06115,Machala,Socios pasivos,34,1.1,324.35,control,0,1
+S06130,Machala,Digitales jóvenes,31,1.3,1899.83,tratamiento,0,1
+S05742,Gualaceo,Ahorristas tradicionales,51,18.4,4607.97,tratamiento,1,0
+S05181,Loja,Socios pasivos,46,3.2,364.04,control,0,0
+S05366,Cuenca Totoracocha,Socios pasivos,34,4.6,82.05,control,0,0
+S00160,Azogues,Socios pasivos,61,5.8,102.23,tratamiento,0,0
+S04668,Cañar,Ahorristas tradicionales,60,10.5,15900.23,tratamiento,1,0
+S05593,Macas,Socios pasivos,68,1.8,253.14,tratamiento,1,0
+S05902,Azogues,Socios pasivos,29,8.7,18.56,control,0,0
+S00519,Machala,Digitales jóvenes,37,1.5,647.28,control,0,0
+S00547,Cuenca Centro,Ahorristas tradicionales,64,17.5,9955.49,tratamiento,1,0
+S06301,Gualaceo,Digitales jóvenes,21,1.7,1821.15,tratamiento,0,1
+S06148,Cañar,Socios pasivos,37,3.5,129.47,control,0,1
+S06305,Gualaceo,Socios pasivos,61,6.3,200.2,control,0,1
+S05242,Cuenca Centro,Socios pasivos,44,5.2,169.59,tratamiento,1,0
+S02484,Macas,Digitales jóvenes,35,3.0,953.57,control,0,0
+S06240,Cuenca Totoracocha,Socios pasivos,45,4.5,57.35,control,0,1
+S01862,Cuenca Centro,Digitales jóvenes,37,8.8,423.31,control,0,0
+S04817,Cuenca Totoracocha,Digitales jóvenes,19,0.5,730.98,control,0,0
+S00769,Cuenca Centro,Ahorristas tradicionales,58,5.7,7826.74,tratamiento,0,0
+S06026,Cuenca Centro,Microempresarios con crédito,39,7.8,634.0,tratamiento,0,1
+S05787,Cuenca Centro,Digitales jóvenes,34,2.0,858.99,tratamiento,0,0
+S05309,Cuenca Centro,Microempresarios con crédito,43,8.1,877.41,control,0,0
+S03469,Cañar,Ahorristas tradicionales,61,9.3,25261.72,tratamiento,1,0
+S04824,Azogues,Socios pasivos,49,1.8,60.02,tratamiento,0,0
+S01906,Cuenca Centro,Microempresarios con crédito,46,4.1,1339.87,tratamiento,0,0
+S03395,Macas,Socios pasivos,39,3.2,221.38,tratamiento,1,0
+S04561,Gualaceo,Ahorristas tradicionales,57,11.1,3775.67,control,0,0
+S04078,Macas,Socios pasivos,35,2.0,128.21,tratamiento,0,0
+S00326,Cuenca Centro,Microempresarios con crédito,35,4.4,3405.0,control,0,0
+S01710,Cañar,Socios pasivos,48,7.8,1063.4,control,0,0
+S00818,Azogues,Socios pasivos,45,7.1,257.95,tratamiento,0,0
+S05932,Cuenca Centro,Socios pasivos,29,1.1,152.51,tratamiento,0,0
+S04982,Cuenca Centro,Socios pasivos,54,4.4,52.9,control,0,0
+S06190,Machala,Ahorristas tradicionales,53,5.2,29592.02,control,0,1
+S05972,Cuenca Totoracocha,Ahorristas tradicionales,56,12.2,660.77,control,0,0
+S06244,Loja,Socios pasivos,45,9.6,463.08,tratamiento,0,1
+S06192,Cuenca Centro,Digitales jóvenes,53,1.8,760.58,tratamiento,0,1
+S03229,Cuenca Totoracocha,Microempresarios con crédito,41,13.6,7381.5,tratamiento,0,0
+S04810,Cuenca Centro,Microempresarios con crédito,58,5.7,2498.69,tratamiento,1,0
+S03583,Loja,Digitales jóvenes,34,2.9,1634.56,tratamiento,1,0
+S04498,Cuenca Centro,Socios pasivos,25,3.9,47.84,control,0,0
+S05255,Machala,Digitales jóvenes,25,1.9,1710.18,control,0,0
+S00410,Macas,Microempresarios con crédito,44,2.7,1779.17,control,0,0
+S01405,Cuenca Centro,Digitales jóvenes,23,2.9,859.06,control,0,0
+S05803,Cuenca Totoracocha,Socios pasivos,46,3.5,99.03,control,0,0
+S06188,Cañar,Digitales jóvenes,19,0.5,1090.81,control,0,1
+S00079,Machala,Microempresarios con crédito,44,10.4,892.52,control,0,0
+S00291,Cuenca Centro,Digitales jóvenes,41,3.5,429.82,tratamiento,0,0
+S05101,Cuenca Centro,Microempresarios con crédito,59,11.0,3720.08,tratamiento,0,0
+S01087,Cuenca Totoracocha,Digitales jóvenes,34,3.4,640.79,tratamiento,1,0
+S05616,Loja,Digitales jóvenes,29,3.2,541.92,control,0,0
+S02875,Macas,Ahorristas tradicionales,51,12.2,4100.43,tratamiento,1,0
+S06040,Macas,Socios pasivos,20,1.5,445.69,tratamiento,0,1
+S00517,Loja,Digitales jóvenes,31,2.4,210.35,control,0,0
+S04729,Machala,Microempresarios con crédito,57,5.4,2505.67,tratamiento,0,0
+S00560,Cuenca Centro,Digitales jóvenes,20,1.5,795.24,tratamiento,0,0
+S00697,Azogues,Socios pasivos,32,0.8,405.4,control,0,0
+S05344,Cuenca Totoracocha,Microempresarios con crédito,35,3.2,1337.14,control,0,0
+S06019,Cañar,Digitales jóvenes,28,1.6,2294.8,tratamiento,0,1
+S02285,Loja,Microempresarios con crédito,50,6.2,3408.15,tratamiento,1,0
+S06295,Cuenca Totoracocha,Digitales jóvenes,19,0.5,1175.1,control,0,1
+S04290,Macas,Digitales jóvenes,55,2.1,992.64,tratamiento,0,0
+S04916,Azogues,Socios pasivos,37,3.5,46.36,control,0,0
+S05453,Macas,Socios pasivos,32,0.8,448.05,tratamiento,0,0
+S04104,Azogues,Socios pasivos,60,12.8,421.05,control,0,0
+S06062,Cuenca Centro,Socios pasivos,30,2.9,68.61,control,0,1
+S03618,Cañar,Socios pasivos,49,2.7,634.06,tratamiento,0,0
+S06251,Machala,Socios pasivos,58,5.0,168.89,control,0,1
+S06351,Azogues,Digitales jóvenes,27,1.6,1299.91,control,0,1
+S04989,Azogues,Digitales jóvenes,34,2.2,862.35,control,0,0
+S03273,Cuenca Centro,Ahorristas tradicionales,49,24.8,33229.99,tratamiento,1,0
+S01357,Cuenca Centro,Digitales jóvenes,36,5.9,729.18,tratamiento,0,0
+S04261,Gualaceo,Ahorristas tradicionales,63,16.3,680.08,tratamiento,0,0
+S06332,Cuenca Centro,Digitales jóvenes,28,2.1,213.41,control,0,1
+S01104,Macas,Socios pasivos,51,8.4,68.8,tratamiento,0,0
+S02756,Cuenca Centro,Ahorristas tradicionales,59,33.9,6729.92,control,0,0
+S05675,Cuenca Centro,Microempresarios con crédito,35,6.0,1612.78,tratamiento,1,0
+S02296,Azogues,Digitales jóvenes,33,6.9,6045.33,tratamiento,0,0
+S01471,Cuenca Centro,Microempresarios con crédito,38,5.3,5834.38,control,0,0
+S06273,Macas,Microempresarios con crédito,62,6.2,729.36,control,0,1
+S00496,Cuenca Centro,Socios pasivos,58,3.4,45.07,control,0,0
+S03381,Cañar,Digitales jóvenes,34,3.5,325.15,control,0,0
+S00460,Machala,Ahorristas tradicionales,49,13.3,2902.72,control,0,0
+S03369,Cuenca Centro,Socios pasivos,33,5.3,100.89,tratamiento,1,0
+S00319,Machala,Ahorristas tradicionales,44,21.0,4187.47,tratamiento,0,0
+S05923,Machala,Digitales jóvenes,39,1.8,185.69,tratamiento,0,0
+S01514,Azogues,Digitales jóvenes,21,2.5,747.04,control,0,0
+S00814,Loja,Ahorristas tradicionales,75,9.7,1147.28,control,0,0
+S02458,Cuenca Centro,Ahorristas tradicionales,62,15.9,25054.34,tratamiento,0,0
+S06238,Loja,Socios pasivos,37,2.2,43.42,control,0,1
+S03354,Cuenca Centro,Microempresarios con crédito,47,4.9,2389.86,tratamiento,0,0
+S02377,Cañar,Digitales jóvenes,21,2.1,436.83,tratamiento,0,0
+S06315,Cuenca Centro,Digitales jóvenes,31,4.0,1332.08,tratamiento,0,1
+S04865,Cuenca Totoracocha,Digitales jóvenes,36,2.9,3289.2,control,0,0
+S05240,Cuenca Centro,Microempresarios con crédito,67,6.4,1285.64,tratamiento,0,0
+S06270,Gualaceo,Digitales jóvenes,29,1.3,1588.26,control,0,1
+S01384,Cuenca Centro,Digitales jóvenes,31,1.1,241.26,control,0,0
+S02053,Cuenca Totoracocha,Microempresarios con crédito,39,14.4,1514.53,control,0,0
+S01376,Gualaceo,Socios pasivos,38,0.7,58.77,control,0,0
+S04010,Loja,Ahorristas tradicionales,53,19.6,3584.34,control,0,0
+S04614,Cuenca Centro,Socios pasivos,37,1.5,849.53,tratamiento,0,0
+S04198,Cuenca Centro,Socios pasivos,29,5.8,380.98,control,0,0
+S05243,Cuenca Totoracocha,Socios pasivos,43,7.1,79.07,control,0,0
+S01016,Azogues,Digitales jóvenes,33,1.4,1623.67,control,0,0
+S06373,Cuenca Centro,Digitales jóvenes,24,4.2,2400.33,control,0,1
+S03160,Gualaceo,Socios pasivos,45,3.3,350.55,tratamiento,0,0
+S02467,Azogues,Digitales jóvenes,19,0.3,693.95,tratamiento,1,0
+S04056,Loja,Digitales jóvenes,37,2.5,264.26,control,0,0
+S06309,Cuenca Totoracocha,Socios pasivos,50,4.4,748.74,control,0,1
+S00779,Loja,Socios pasivos,48,5.2,60.17,tratamiento,0,0
+S04620,Machala,Microempresarios con crédito,36,9.6,1141.34,control,0,0
+S03442,Cuenca Totoracocha,Digitales jóvenes,25,1.6,1424.14,control,0,0
+S02775,Azogues,Digitales jóvenes,32,1.1,551.49,tratamiento,0,0
+S06179,Cañar,Digitales jóvenes,38,2.8,1629.14,tratamiento,0,1
+S06029,Cuenca Centro,Digitales jóvenes,24,1.2,2444.63,tratamiento,0,1
+S05099,Cuenca Centro,Ahorristas tradicionales,43,6.3,2122.4,tratamiento,1,0
+S04658,Machala,Digitales jóvenes,37,2.7,113.7,control,0,0
+S05528,Cuenca Centro,Socios pasivos,42,1.9,503.0,tratamiento,0,0
+S00333,Cuenca Totoracocha,Digitales jóvenes,37,1.2,198.2,tratamiento,0,0
+S04314,Cuenca Centro,Digitales jóvenes,31,1.3,1083.41,tratamiento,0,0
+S03294,Azogues,Socios pasivos,24,5.5,46.13,control,0,0
+S01703,Loja,Digitales jóvenes,19,0.5,789.19,tratamiento,1,0
+S03608,Machala,Ahorristas tradicionales,49,22.0,9312.87,control,0,0
+S02197,Gualaceo,Ahorristas tradicionales,63,12.8,2010.82,tratamiento,0,0
+S05286,Machala,Socios pasivos,54,4.8,188.29,control,0,0
+S03425,Machala,Socios pasivos,42,9.2,621.83,control,0,0
+S00350,Gualaceo,Socios pasivos,40,7.5,67.79,tratamiento,0,0
+S04214,Machala,Digitales jóvenes,24,1.8,1208.88,control,0,0
+S01234,Cuenca Centro,Socios pasivos,36,6.1,120.68,control,0,0
+S02797,Cuenca Totoracocha,Socios pasivos,26,3.6,70.76,tratamiento,0,0
+S03403,Loja,Digitales jóvenes,36,2.8,2988.14,tratamiento,1,0
+S00878,Cuenca Centro,Socios pasivos,56,2.6,60.02,control,0,0
+S03811,Machala,Ahorristas tradicionales,57,15.2,3039.16,control,0,0
+S01658,Loja,Socios pasivos,42,6.0,141.56,control,0,0
+S06147,Macas,Digitales jóvenes,24,5.5,486.05,control,0,1
+S05944,Gualaceo,Socios pasivos,45,4.9,41.67,tratamiento,1,0
+S01779,Macas,Microempresarios con crédito,30,4.3,541.4,control,0,0
+S06262,Azogues,Socios pasivos,42,1.9,190.49,control,0,1
+S01001,Azogues,Socios pasivos,24,4.7,288.63,tratamiento,0,0
+S04751,Cuenca Centro,Socios pasivos,37,2.5,452.1,control,0,0
+S04526,Azogues,Socios pasivos,40,2.4,79.91,tratamiento,0,0
+S02663,Cuenca Centro,Digitales jóvenes,28,1.0,968.04,control,0,0
+S06336,Loja,Microempresarios con crédito,48,3.5,747.48,tratamiento,0,1
+S04037,Cuenca Centro,Ahorristas tradicionales,70,17.9,2535.26,control,0,0
+S01068,Machala,Ahorristas tradicionales,47,11.4,18438.28,control,0,0
+S02866,Cuenca Centro,Digitales jóvenes,23,0.9,2850.84,tratamiento,0,0
+S05475,Cuenca Centro,Digitales jóvenes,34,4.3,1549.66,control,0,0
+S04809,Machala,Digitales jóvenes,22,3.5,2280.27,tratamiento,0,0
+S05605,Azogues,Ahorristas tradicionales,75,11.0,43122.66,control,0,0
+S02796,Macas,Digitales jóvenes,28,3.3,4018.59,tratamiento,0,0
+S00642,Macas,Digitales jóvenes,35,2.4,1953.63,control,0,0
+S01188,Macas,Socios pasivos,25,1.1,116.15,tratamiento,0,0
+S04470,Azogues,Microempresarios con crédito,43,1.0,2053.15,tratamiento,1,0
+S01898,Machala,Digitales jóvenes,41,2.3,3264.83,tratamiento,1,0
+S02186,Machala,Microempresarios con crédito,33,13.2,1126.93,tratamiento,0,0
+S06246,Cuenca Centro,Digitales jóvenes,30,1.5,890.98,tratamiento,0,1
+S06353,Cuenca Centro,Digitales jóvenes,51,2.6,1094.37,tratamiento,0,1
+S05648,Cuenca Totoracocha,Socios pasivos,31,2.6,99.27,tratamiento,1,0
+S04324,Machala,Digitales jóvenes,36,0.6,405.03,tratamiento,1,0
+S02142,Macas,Ahorristas tradicionales,67,34.3,6563.77,tratamiento,0,0
+S02999,Cuenca Totoracocha,Digitales jóvenes,22,3.5,775.18,tratamiento,1,0
+S04831,Cuenca Centro,Socios pasivos,53,3.3,303.39,tratamiento,0,0
+S06212,Machala,Digitales jóvenes,36,4.3,3833.48,control,0,1
+S02706,Loja,Digitales jóvenes,36,3.7,5710.2,tratamiento,1,0
+S01389,Machala,Socios pasivos,45,5.1,143.01,control,0,0
+S04961,Loja,Digitales jóvenes,19,0.5,813.87,tratamiento,0,0
+S00262,Cuenca Centro,Digitales jóvenes,19,0.5,403.53,control,0,0
+S02063,Macas,Socios pasivos,28,9.5,31.4,control,0,0
+S03855,Azogues,Digitales jóvenes,41,2.1,323.56,tratamiento,1,0
+S04454,Machala,Digitales jóvenes,19,0.5,1058.83,control,0,0
+S06374,Cuenca Totoracocha,Socios pasivos,51,7.6,177.81,tratamiento,0,1
+S03815,Machala,Digitales jóvenes,32,0.7,453.24,control,0,0
+S02505,Gualaceo,Digitales jóvenes,31,1.8,296.43,tratamiento,1,0
+S00489,Cuenca Centro,Socios pasivos,38,5.4,213.94,control,0,0
+S01391,Loja,Ahorristas tradicionales,74,15.6,674.18,control,0,0
+S06350,Loja,Digitales jóvenes,35,5.4,1258.26,tratamiento,0,1
+S06361,Gualaceo,Digitales jóvenes,30,3.4,877.07,tratamiento,0,1
+S02837,Loja,Microempresarios con crédito,44,2.4,2254.9,control,0,0
+S06059,Machala,Socios pasivos,31,1.5,185.06,tratamiento,0,1
+S05073,Gualaceo,Ahorristas tradicionales,59,7.2,3962.55,tratamiento,0,0
+S03688,Cuenca Centro,Digitales jóvenes,19,0.5,1581.3,tratamiento,1,0
+S02565,Azogues,Ahorristas tradicionales,46,8.3,1428.68,tratamiento,1,0
+S01476,Macas,Digitales jóvenes,19,0.5,1039.07,tratamiento,0,0
+S06000,Cuenca Totoracocha,Socios pasivos,37,6.0,102.72,tratamiento,0,0
+S01878,Cuenca Centro,Socios pasivos,56,2.1,44.04,tratamiento,1,0
+S03090,Cuenca Centro,Microempresarios con crédito,37,0.2,1527.2,tratamiento,0,0
+S03949,Machala,Digitales jóvenes,19,0.5,931.82,control,0,0
+S04475,Cuenca Centro,Socios pasivos,37,7.9,62.28,control,0,0
+S02787,Loja,Socios pasivos,40,3.5,125.32,control,0,0
+S02704,Cuenca Centro,Digitales jóvenes,33,3.4,933.16,control,0,0
+S06164,Macas,Socios pasivos,29,2.5,34.31,control,0,1
+S04850,Loja,Digitales jóvenes,36,4.0,1766.89,control,0,0
+S02744,Loja,Digitales jóvenes,24,0.9,760.76,control,0,0
+S06071,Machala,Digitales jóvenes,32,2.0,2270.12,tratamiento,0,1
+S02812,Machala,Socios pasivos,50,3.5,426.57,control,0,0
+S06203,Gualaceo,Digitales jóvenes,31,3.1,406.39,control,0,1
+S01673,Loja,Socios pasivos,37,4.2,196.05,control,0,0
+S06205,Loja,Ahorristas tradicionales,46,27.5,1539.19,control,0,1
+S05393,Azogues,Socios pasivos,35,5.2,33.19,control,0,0
+S05641,Cuenca Totoracocha,Ahorristas tradicionales,55,10.2,5837.24,control,0,0
+S04083,Azogues,Socios pasivos,40,2.5,41.92,control,0,0
+S06368,Cañar,Digitales jóvenes,19,0.5,1390.13,control,0,1
+S00809,Cuenca Totoracocha,Socios pasivos,39,4.0,44.39,tratamiento,0,0
+S05996,Cañar,Microempresarios con crédito,45,7.8,846.62,control,0,0
+S06310,Cañar,Digitales jóvenes,28,1.7,1488.17,tratamiento,1,1
+S01776,Macas,Ahorristas tradicionales,52,7.5,4895.59,control,0,0
+S06105,Cuenca Centro,Socios pasivos,42,2.9,6.94,tratamiento,0,1
+S04651,Cuenca Centro,Socios pasivos,31,8.2,123.0,control,0,0
+S03846,Cañar,Socios pasivos,23,3.2,184.16,control,0,0
+S03106,Macas,Digitales jóvenes,27,1.9,1123.24,control,0,0
+S03956,Gualaceo,Digitales jóvenes,33,0.4,721.49,tratamiento,1,0
+S00017,Cuenca Totoracocha,Digitales jóvenes,20,1.5,1393.64,tratamiento,1,0
+S06254,Machala,Microempresarios con crédito,49,2.6,778.88,control,0,1
+S01490,Cuenca Totoracocha,Digitales jóvenes,38,3.1,500.1,tratamiento,0,0
+S00928,Loja,Digitales jóvenes,31,4.9,811.19,tratamiento,0,0
+S01430,Cuenca Totoracocha,Socios pasivos,45,6.5,508.92,tratamiento,0,0
+S01506,Cuenca Totoracocha,Ahorristas tradicionales,56,17.4,2033.01,tratamiento,0,0
+S05779,Loja,Socios pasivos,38,2.9,184.92,control,0,0
+S05942,Cuenca Centro,Microempresarios con crédito,38,6.5,2778.05,control,0,0
+S01178,Cuenca Totoracocha,Digitales jóvenes,25,2.2,1376.17,control,0,0
+S06364,Azogues,Digitales jóvenes,19,0.5,753.14,control,0,1
+S02585,Cuenca Totoracocha,Digitales jóvenes,32,3.0,1305.1,control,0,0
+S06087,Cañar,Socios pasivos,55,2.9,101.52,control,0,1
+S06024,Cuenca Centro,Digitales jóvenes,29,2.1,3060.35,control,0,1
+S01985,Machala,Socios pasivos,46,5.0,216.46,control,0,0
+S04396,Loja,Microempresarios con crédito,37,7.2,1136.8,control,0,0
+S00729,Gualaceo,Microempresarios con crédito,57,2.3,1036.86,tratamiento,0,0
+S06051,Azogues,Ahorristas tradicionales,54,4.5,14975.18,control,0,1
+S05542,Macas,Socios pasivos,47,1.5,456.63,tratamiento,0,0
+S04784,Cuenca Totoracocha,Ahorristas tradicionales,51,15.1,809.93,control,0,0
+S01953,Cuenca Centro,Socios pasivos,27,2.4,76.92,control,0,0
+S01630,Loja,Socios pasivos,46,3.8,372.67,control,0,0
+S02446,Macas,Digitales jóvenes,26,2.1,5128.66,control,0,0
+S03455,Cuenca Centro,Socios pasivos,51,2.5,367.36,tratamiento,1,0
+S03240,Cuenca Centro,Ahorristas tradicionales,57,6.0,378.72,control,0,0
+S03277,Cuenca Centro,Digitales jóvenes,32,4.1,1109.68,tratamiento,0,0
+S04452,Machala,Ahorristas tradicionales,39,17.9,8783.72,tratamiento,0,0
+S02922,Machala,Ahorristas tradicionales,65,16.7,5677.02,control,0,0
+S03738,Cuenca Totoracocha,Socios pasivos,42,3.0,158.1,control,0,0
+S05001,Loja,Socios pasivos,47,4.6,191.98,tratamiento,1,0
+S01256,Azogues,Socios pasivos,35,6.7,533.96,control,0,0
+S02794,Cuenca Centro,Microempresarios con crédito,45,5.2,3158.05,tratamiento,0,0
+S01410,Machala,Digitales jóvenes,48,3.5,773.69,tratamiento,0,0
+S05389,Cañar,Digitales jóvenes,35,1.2,1433.75,control,0,0
+S01849,Machala,Microempresarios con crédito,54,2.1,6056.35,control,0,0
+S02135,Cuenca Centro,Socios pasivos,39,3.5,71.09,control,0,0
+S03176,Gualaceo,Socios pasivos,45,3.4,203.41,tratamiento,0,0
+S06078,Cuenca Centro,Digitales jóvenes,27,6.5,1141.93,tratamiento,0,1
+S03220,Cuenca Totoracocha,Socios pasivos,41,8.8,183.02,control,0,0
+S01370,Machala,Digitales jóvenes,41,5.1,1371.01,control,0,0
+S06012,Cuenca Centro,Digitales jóvenes,32,2.2,2760.22,control,0,1
+S03134,Azogues,Digitales jóvenes,32,0.6,762.95,control,0,0
+S04928,Cuenca Centro,Socios pasivos,41,3.2,484.42,tratamiento,0,0
+S06091,Loja,Digitales jóvenes,20,1.2,2287.35,tratamiento,0,1
+S00314,Azogues,Socios pasivos,31,3.0,367.61,control,0,0
+S04887,Cuenca Centro,Digitales jóvenes,30,0.7,356.03,tratamiento,1,0
+S01850,Machala,Microempresarios con crédito,53,8.0,1045.29,control,0,0
+S00189,Macas,Microempresarios con crédito,37,11.5,4305.8,tratamiento,0,0
+S01083,Machala,Digitales jóvenes,40,4.7,1255.86,control,0,0
+S03513,Macas,Socios pasivos,56,1.5,503.98,tratamiento,1,0
+S02266,Macas,Digitales jóvenes,45,1.8,882.65,control,0,0
+S05296,Loja,Digitales jóvenes,19,0.5,1281.38,tratamiento,0,0
+S06083,Macas,Socios pasivos,45,1.4,237.03,control,0,1
+S04701,Machala,Microempresarios con crédito,51,3.9,551.1,control,0,0
+S03010,Gualaceo,Ahorristas tradicionales,61,6.4,1016.52,tratamiento,1,0
+S03234,Cuenca Centro,Microempresarios con crédito,61,2.7,2686.34,control,0,0
+S03910,Cuenca Totoracocha,Socios pasivos,38,0.6,132.58,tratamiento,0,0
+S03103,Cuenca Centro,Socios pasivos,37,8.1,32.04,tratamiento,0,0
+S04805,Machala,Socios pasivos,41,10.3,740.75,control,0,0
+S01932,Cuenca Centro,Digitales jóvenes,19,0.5,1064.44,tratamiento,0,0
+S04549,Gualaceo,Socios pasivos,39,2.6,275.79,tratamiento,0,0
+S04067,Cuenca Totoracocha,Socios pasivos,36,4.7,119.09,tratamiento,1,0
+S03754,Macas,Socios pasivos,26,4.8,25.01,control,0,0
+S01470,Cuenca Totoracocha,Ahorristas tradicionales,54,5.4,2260.02,control,0,0
+S05663,Cuenca Totoracocha,Socios pasivos,36,3.5,85.55,tratamiento,0,0
+S02234,Cuenca Totoracocha,Socios pasivos,42,6.5,133.94,control,0,0
+S05117,Azogues,Digitales jóvenes,22,2.5,489.61,control,0,0
+S06206,Loja,Socios pasivos,39,3.6,98.12,control,0,1
+S02172,Gualaceo,Socios pasivos,37,3.0,480.01,control,0,0
+S06358,Cañar,Microempresarios con crédito,48,13.4,3296.13,control,0,1
+S03140,Cuenca Centro,Ahorristas tradicionales,30,11.3,242.47,control,0,0
+S01657,Azogues,Ahorristas tradicionales,58,3.8,6540.78,control,0,0
+S04568,Cuenca Centro,Digitales jóvenes,40,2.2,898.28,control,0,0
+S02777,Loja,Socios pasivos,47,6.4,336.14,control,0,0
+S01385,Macas,Digitales jóvenes,28,2.5,515.17,tratamiento,0,0
+S01246,Machala,Socios pasivos,41,7.1,24.15,tratamiento,1,0
+S03178,Machala,Ahorristas tradicionales,61,39.5,15300.37,tratamiento,1,0
+S04244,Gualaceo,Socios pasivos,27,5.1,469.94,tratamiento,0,0
+S02445,Azogues,Ahorristas tradicionales,62,14.4,22139.91,tratamiento,0,0
+S03789,Machala,Digitales jóvenes,38,2.0,1067.58,control,0,0
+S06267,Machala,Socios pasivos,52,7.8,95.58,tratamiento,0,1
+S04977,Macas,Digitales jóvenes,47,2.1,104.48,control,0,0
+S04890,Azogues,Socios pasivos,33,10.1,453.35,tratamiento,0,0
+S02387,Machala,Ahorristas tradicionales,48,8.9,3784.93,tratamiento,0,0
+S06013,Machala,Digitales jóvenes,23,3.7,392.09,control,0,1
+S04697,Gualaceo,Socios pasivos,32,4.5,716.04,control,0,0
+S03137,Cuenca Totoracocha,Digitales jóvenes,33,2.1,1697.22,tratamiento,1,0
+S02352,Machala,Ahorristas tradicionales,52,13.5,22572.27,tratamiento,1,0
+S02703,Cuenca Centro,Ahorristas tradicionales,49,13.5,5929.76,control,0,0
+S04173,Azogues,Socios pasivos,40,1.9,281.92,control,0,0
+S01969,Cañar,Ahorristas tradicionales,49,20.6,9787.73,control,0,0
+S01851,Macas,Socios pasivos,33,8.2,194.4,control,0,0
+S04022,Cuenca Totoracocha,Microempresarios con crédito,56,3.7,888.32,control,0,0
+S01184,Cañar,Socios pasivos,19,0.5,182.77,tratamiento,0,0
+S01074,Cuenca Centro,Socios pasivos,37,2.7,130.52,tratamiento,0,0
+S02630,Gualaceo,Digitales jóvenes,29,2.1,387.01,control,0,0
+S03869,Loja,Socios pasivos,48,11.8,448.77,control,0,0
+S06230,Cuenca Totoracocha,Socios pasivos,51,4.4,192.14,control,0,1
+S01449,Cuenca Centro,Socios pasivos,39,6.4,132.48,tratamiento,0,0
+S04378,Loja,Digitales jóvenes,33,1.8,322.56,tratamiento,0,0
+S02202,Gualaceo,Microempresarios con crédito,32,1.5,2099.38,tratamiento,0,0
+S06061,Cuenca Centro,Digitales jóvenes,42,1.1,148.28,control,0,1
+S05442,Cuenca Centro,Socios pasivos,36,1.5,83.81,tratamiento,1,0
+S01064,Macas,Socios pasivos,54,1.8,633.64,control,0,0
+S03048,Loja,Ahorristas tradicionales,55,12.6,5514.64,control,0,0
+S02208,Machala,Digitales jóvenes,21,2.5,2312.95,control,0,0
+S05863,Azogues,Socios pasivos,73,3.9,1108.02,tratamiento,0,0
+S06149,Loja,Digitales jóvenes,30,3.7,348.42,control,0,1
+S06095,Cuenca Centro,Socios pasivos,45,5.9,145.26,tratamiento,0,1
+S03330,Machala,Microempresarios con crédito,66,7.2,15085.88,control,0,0
+S06218,Gualaceo,Ahorristas tradicionales,38,2.7,3886.39,control,0,1
+S05919,Azogues,Microempresarios con crédito,49,3.0,3329.97,control,0,0
+S04218,Macas,Socios pasivos,43,2.7,95.26,tratamiento,0,0
+S06231,Azogues,Socios pasivos,47,10.1,50.16,control,0,1
+S05415,Gualaceo,Microempresarios con crédito,59,2.8,7527.34,tratamiento,1,0
+S05283,Machala,Ahorristas tradicionales,71,18.2,3994.9,control,0,0
+S03055,Machala,Microempresarios con crédito,38,2.4,2519.85,tratamiento,1,0
+S05850,Machala,Digitales jóvenes,38,1.3,341.79,control,0,0
+S06370,Cuenca Centro,Socios pasivos,33,4.4,59.25,tratamiento,0,1
+S03304,Machala,Ahorristas tradicionales,58,31.7,2523.02,tratamiento,0,0
+S05006,Gualaceo,Socios pasivos,35,5.6,121.6,control,0,0
+S00820,Azogues,Socios pasivos,48,4.9,90.08,control,0,0
+S06049,Cuenca Centro,Digitales jóvenes,19,0.5,451.66,control,0,1
+S01938,Loja,Digitales jóvenes,37,2.3,590.95,tratamiento,0,0
+S04606,Macas,Microempresarios con crédito,38,4.1,933.3,tratamiento,0,0
+S06371,Machala,Digitales jóvenes,19,0.5,1791.38,tratamiento,0,1
+S04021,Machala,Digitales jóvenes,37,3.0,289.65,control,0,0
+S02268,Loja,Digitales jóvenes,24,3.6,404.5,control,0,0
+S03269,Cuenca Totoracocha,Digitales jóvenes,24,2.6,897.21,tratamiento,1,0
+S01268,Macas,Digitales jóvenes,39,1.7,417.53,tratamiento,1,0
+S00310,Loja,Ahorristas tradicionales,41,16.4,8506.24,tratamiento,0,0
+S02848,Cuenca Centro,Socios pasivos,24,5.5,178.78,tratamiento,1,0
+S05484,Cuenca Centro,Socios pasivos,31,5.7,367.71,tratamiento,1,0
+S03198,Gualaceo,Microempresarios con crédito,49,9.2,8216.44,control,0,0
+S06327,Cuenca Totoracocha,Digitales jóvenes,33,2.3,1006.34,tratamiento,0,1
+S00407,Loja,Digitales jóvenes,46,0.5,1032.63,control,0,0
+S06140,Azogues,Microempresarios con crédito,35,7.1,286.79,tratamiento,1,1
+S04700,Cañar,Socios pasivos,30,2.4,262.62,tratamiento,0,0
+S01684,Azogues,Ahorristas tradicionales,56,7.8,3834.22,tratamiento,1,0
+S06143,Macas,Digitales jóvenes,34,2.1,249.1,control,0,1
+S06055,Cañar,Digitales jóvenes,27,3.1,473.05,tratamiento,0,1
+S05132,Gualaceo,Socios pasivos,52,7.1,44.21,tratamiento,0,0
+S00259,Cuenca Totoracocha,Socios pasivos,58,2.7,314.59,control,0,0
+S05940,Azogues,Digitales jóvenes,35,0.9,3487.03,control,0,0
+S02272,Gualaceo,Socios pasivos,42,1.7,164.81,control,0,0
+S06020,Cuenca Totoracocha,Digitales jóvenes,23,3.0,670.82,control,0,1
+S03430,Cuenca Centro,Digitales jóvenes,38,0.6,845.93,control,0,0
+S00391,Cuenca Centro,Socios pasivos,51,6.1,171.2,control,0,0
+S04669,Loja,Microempresarios con crédito,41,6.0,1207.37,control,0,0
+S02987,Macas,Digitales jóvenes,33,1.6,925.82,tratamiento,1,0
+S02676,Cuenca Centro,Socios pasivos,68,4.6,189.95,tratamiento,0,0
+S00357,Cuenca Centro,Microempresarios con crédito,67,3.8,8811.92,tratamiento,0,0
+S01855,Gualaceo,Ahorristas tradicionales,63,14.9,4454.04,control,0,0
+S04353,Cuenca Totoracocha,Microempresarios con crédito,46,5.2,1404.1,tratamiento,1,0
+S05778,Cuenca Totoracocha,Socios pasivos,31,3.5,33.21,tratamiento,1,0
+S04025,Machala,Socios pasivos,31,3.3,46.88,tratamiento,1,0
+S01712,Azogues,Digitales jóvenes,20,1.5,180.91,control,0,0
+S05529,Azogues,Socios pasivos,38,6.4,223.25,tratamiento,1,0
+S04589,Cuenca Centro,Ahorristas tradicionales,71,10.6,1758.5,control,0,0
+S00128,Cuenca Centro,Socios pasivos,34,1.4,113.24,tratamiento,0,0
+S01768,Cuenca Centro,Ahorristas tradicionales,59,13.1,1740.26,control,0,0
+S02203,Loja,Digitales jóvenes,49,2.4,311.44,tratamiento,1,0
+S01477,Cuenca Centro,Socios pasivos,40,4.2,48.09,tratamiento,0,0
+S06120,Machala,Digitales jóvenes,19,0.5,2392.04,tratamiento,0,1
+S01007,Cuenca Totoracocha,Socios pasivos,39,1.5,35.58,control,0,0
+S01011,Machala,Microempresarios con crédito,45,2.6,821.68,control,0,0
+S06067,Cuenca Totoracocha,Digitales jóvenes,48,0.9,2483.88,tratamiento,0,1
+S06010,Loja,Socios pasivos,39,5.3,76.89,tratamiento,0,1
+S06198,Cuenca Centro,Socios pasivos,49,1.4,164.25,control,0,1
+S00033,Cuenca Centro,Socios pasivos,36,3.1,132.8,control,0,0
+S03464,Loja,Microempresarios con crédito,61,8.8,1460.76,control,0,0
+S02650,Machala,Microempresarios con crédito,50,11.4,2073.17,control,0,0
+S06191,Cuenca Totoracocha,Socios pasivos,37,1.6,73.76,tratamiento,1,1
+S06242,Cañar,Ahorristas tradicionales,56,14.9,738.09,tratamiento,0,1
+S06131,Cuenca Centro,Ahorristas tradicionales,62,13.8,3307.52,tratamiento,0,1
+S02102,Cuenca Totoracocha,Digitales jóvenes,35,1.0,2610.12,control,0,0
+S06261,Cuenca Centro,Microempresarios con crédito,55,4.3,2102.3,control,0,1
+S04703,Loja,Microempresarios con crédito,58,2.2,813.02,tratamiento,0,0
+S03736,Azogues,Digitales jóvenes,29,0.6,901.56,tratamiento,1,0
+S01874,Cuenca Centro,Socios pasivos,33,3.3,283.98,tratamiento,0,0
+S06256,Cuenca Totoracocha,Socios pasivos,22,2.2,101.92,tratamiento,0,1
+S05362,Cañar,Socios pasivos,40,2.7,98.75,tratamiento,1,0
+S05446,Azogues,Microempresarios con crédito,37,5.7,703.47,control,0,0
+S02375,Cuenca Centro,Socios pasivos,34,3.4,102.85,control,0,0
+S04594,Cuenca Centro,Digitales jóvenes,42,1.8,2936.58,tratamiento,0,0
+S03772,Gualaceo,Digitales jóvenes,34,3.4,385.34,tratamiento,0,0
+S04283,Loja,Microempresarios con crédito,51,2.9,423.93,control,0,0
+S04130,Cuenca Totoracocha,Microempresarios con crédito,48,5.5,3340.12,control,0,0
+S01694,Cuenca Centro,Ahorristas tradicionales,56,4.0,3323.15,control,0,0
+S04983,Machala,Ahorristas tradicionales,71,25.0,3366.45,control,0,0
+S03606,Machala,Digitales jóvenes,33,0.5,424.59,tratamiento,0,0
+S02908,Machala,Microempresarios con crédito,63,16.1,1370.19,tratamiento,1,0
+S06334,Gualaceo,Digitales jóvenes,36,2.1,1919.67,control,0,1
+S00923,Cuenca Centro,Socios pasivos,35,2.8,733.95,tratamiento,0,0
+S04295,Cuenca Centro,Microempresarios con crédito,33,7.1,846.25,tratamiento,0,0
+S01814,Azogues,Microempresarios con crédito,52,4.5,1783.66,tratamiento,0,0
+S06349,Cuenca Centro,Digitales jóvenes,26,0.8,775.38,tratamiento,1,1
+S01437,Cuenca Centro,Digitales jóvenes,21,2.5,1158.35,tratamiento,0,0
+S03156,Loja,Socios pasivos,40,3.7,267.2,tratamiento,0,0
+S04829,Macas,Socios pasivos,26,0.9,27.54,control,0,0
+S02835,Gualaceo,Microempresarios con crédito,35,6.3,2026.6,tratamiento,0,0
+S04133,Machala,Socios pasivos,33,1.6,42.89,tratamiento,0,0
+S01925,Macas,Microempresarios con crédito,48,14.3,13917.78,control,0,0
+S02371,Machala,Digitales jóvenes,40,2.7,195.21,control,0,0
+S05007,Macas,Digitales jóvenes,19,0.5,607.11,tratamiento,1,0
+S01293,Cuenca Centro,Digitales jóvenes,31,2.6,936.2,control,0,0
+S00974,Cuenca Centro,Ahorristas tradicionales,60,26.8,12957.5,control,0,0
+S00830,Machala,Digitales jóvenes,32,0.7,1884.04,tratamiento,1,0
+S03402,Cuenca Totoracocha,Ahorristas tradicionales,39,20.5,2421.75,tratamiento,0,0
+S04798,Loja,Socios pasivos,40,4.6,38.3,tratamiento,0,0
+S06103,Machala,Socios pasivos,47,5.0,96.47,control,0,1
+S02486,Loja,Microempresarios con crédito,48,13.2,1582.45,tratamiento,0,0
+S01010,Cañar,Ahorristas tradicionales,53,2.2,6983.78,tratamiento,1,0
+S04598,Cuenca Centro,Digitales jóvenes,30,2.7,915.77,tratamiento,0,0
+S05712,Loja,Digitales jóvenes,40,1.6,150.88,tratamiento,0,0
+S04529,Azogues,Digitales jóvenes,23,3.5,1543.6,control,0,0
+S01453,Azogues,Digitales jóvenes,42,1.0,189.83,tratamiento,0,0
+S06151,Machala,Socios pasivos,35,3.7,70.99,tratamiento,1,1
+S06124,Loja,Microempresarios con crédito,37,11.2,1511.03,control,0,1
+S04333,Machala,Socios pasivos,47,2.1,222.1,tratamiento,1,0
+S00449,Cañar,Microempresarios con crédito,45,1.3,2187.31,control,0,0
+S00218,Machala,Socios pasivos,44,9.9,195.32,tratamiento,0,0
+S03739,Cañar,Digitales jóvenes,37,4.8,1001.32,control,0,0
+S03252,Cuenca Centro,Ahorristas tradicionales,62,8.2,2312.38,control,0,0
+S06352,Loja,Digitales jóvenes,30,4.1,260.77,tratamiento,0,1
+S06303,Cuenca Centro,Socios pasivos,37,4.7,650.6,tratamiento,0,1
+S02081,Cuenca Centro,Digitales jóvenes,53,6.5,579.9,tratamiento,0,0
+S06248,Macas,Digitales jóvenes,28,2.9,151.39,control,0,1
+S01045,Cañar,Socios pasivos,21,0.3,383.39,tratamiento,0,0
+S06073,Loja,Ahorristas tradicionales,70,4.8,6488.79,control,0,1
+S06291,Cañar,Socios pasivos,50,2.6,308.84,tratamiento,0,1
+S03009,Cuenca Totoracocha,Microempresarios con crédito,44,12.1,1984.03,tratamiento,1,0
+S03886,Cuenca Centro,Socios pasivos,19,0.5,90.47,control,0,0
+S00827,Cuenca Centro,Digitales jóvenes,37,0.7,2913.35,tratamiento,0,0
+S02670,Cuenca Centro,Ahorristas tradicionales,46,12.4,4788.9,tratamiento,1,0
+S05187,Azogues,Microempresarios con crédito,44,6.6,944.03,tratamiento,1,0
+S02780,Cuenca Totoracocha,Ahorristas tradicionales,64,19.0,9617.5,control,0,0
+S03391,Machala,Ahorristas tradicionales,72,32.6,14659.3,control,0,0
+S00787,Azogues,Socios pasivos,43,3.9,93.14,control,0,0
+S01458,Loja,Socios pasivos,36,6.7,479.82,control,0,0
+S05967,Gualaceo,Digitales jóvenes,24,1.7,545.66,control,0,0
+S06313,Cañar,Digitales jóvenes,26,1.1,2019.87,tratamiento,0,1
+S03012,Loja,Digitales jóvenes,28,2.3,276.19,tratamiento,0,0
+S06359,Machala,Microempresarios con crédito,42,8.6,534.65,control,0,1
+S04216,Machala,Ahorristas tradicionales,62,7.1,2746.04,tratamiento,0,0
+S02236,Machala,Ahorristas tradicionales,43,14.2,7172.23,tratamiento,0,0
+S03625,Machala,Microempresarios con crédito,57,7.0,821.84,control,0,0
+S05473,Cuenca Centro,Digitales jóvenes,22,1.4,1037.56,control,0,0
+S01488,Loja,Socios pasivos,34,3.4,43.58,tratamiento,1,0
+S04628,Azogues,Digitales jóvenes,19,0.5,323.74,control,0,0
+S04403,Loja,Microempresarios con crédito,32,4.7,4332.84,control,0,0
+S04851,Loja,Socios pasivos,50,5.5,455.74,control,0,0
+S03113,Cuenca Centro,Socios pasivos,39,3.0,106.52,control,0,0
+S06097,Cañar,Socios pasivos,50,5.6,264.25,tratamiento,0,1
+S05228,Loja,Socios pasivos,36,2.1,74.2,control,0,0
+S04233,Cuenca Centro,Digitales jóvenes,42,0.8,4527.8,control,0,0
+S03343,Macas,Digitales jóvenes,32,2.7,984.1,control,0,0
+S01836,Loja,Digitales jóvenes,35,0.6,461.43,tratamiento,0,0
+S00881,Cuenca Totoracocha,Digitales jóvenes,19,0.5,1789.07,control,0,0
+S01664,Loja,Ahorristas tradicionales,61,16.6,6073.75,control,0,0
+S04800,Cañar,Microempresarios con crédito,40,14.6,1420.85,control,0,0
+S03255,Loja,Digitales jóvenes,27,2.7,4253.17,tratamiento,1,0
+S02332,Machala,Microempresarios con crédito,29,5.3,6167.14,control,0,0
+S06356,Cuenca Totoracocha,Microempresarios con crédito,52,6.1,575.5,tratamiento,0,1
+S04235,Azogues,Digitales jóvenes,29,2.4,193.23,tratamiento,1,0
+S01501,Loja,Ahorristas tradicionales,67,6.6,10564.59,control,0,0
+S02492,Cuenca Centro,Ahorristas tradicionales,64,9.6,1346.62,control,0,0
+S02402,Gualaceo,Socios pasivos,36,3.0,9.2,tratamiento,0,0
+S06228,Azogues,Socios pasivos,53,8.3,109.49,control,0,1
+S04301,Macas,Microempresarios con crédito,29,8.0,3104.25,tratamiento,0,0
+S03415,Machala,Socios pasivos,43,6.6,54.61,tratamiento,0,0
+S02075,Machala,Socios pasivos,27,3.0,151.3,tratamiento,0,0
+S05338,Cuenca Totoracocha,Socios pasivos,66,5.1,237.05,control,0,0
+S00528,Machala,Socios pasivos,34,5.3,207.96,tratamiento,0,0
+S01661,Loja,Digitales jóvenes,36,3.2,1090.83,tratamiento,0,0
+S02428,Azogues,Microempresarios con crédito,31,2.2,1427.14,tratamiento,1,0
+S04072,Cuenca Centro,Microempresarios con crédito,65,12.1,5726.94,control,0,0
+S01531,Loja,Digitales jóvenes,32,2.0,241.0,tratamiento,1,0
+S06213,Machala,Socios pasivos,37,2.9,262.36,tratamiento,0,1
+S01565,Cuenca Centro,Ahorristas tradicionales,66,17.0,9256.07,control,0,0
+S03489,Loja,Socios pasivos,45,3.7,43.24,control,0,0
+S04879,Machala,Socios pasivos,27,1.5,87.15,tratamiento,1,0
+S05743,Cuenca Centro,Socios pasivos,62,2.1,306.9,tratamiento,1,0
+S03396,Cuenca Totoracocha,Socios pasivos,44,3.6,80.62,tratamiento,0,0
+S02558,Cuenca Centro,Socios pasivos,29,5.9,303.32,control,0,0
+S00445,Cuenca Centro,Ahorristas tradicionales,60,14.7,8182.82,tratamiento,1,0
+S06159,Azogues,Digitales jóvenes,32,1.6,334.65,control,0,1
+S06003,Machala,Socios pasivos,33,5.3,115.38,control,0,1
+S05301,Cuenca Centro,Digitales jóvenes,32,1.7,2529.99,tratamiento,1,0
+S01464,Machala,Digitales jóvenes,32,2.6,500.76,tratamiento,0,0
+S00989,Gualaceo,Socios pasivos,48,2.8,149.43,tratamiento,0,0
+S06100,Cañar,Ahorristas tradicionales,51,19.1,2301.35,control,0,1
+S06290,Azogues,Socios pasivos,31,3.8,136.28,control,0,1
+S05046,Gualaceo,Socios pasivos,49,10.1,91.35,tratamiento,0,0
+S05655,Macas,Ahorristas tradicionales,78,9.6,2876.51,control,0,0
+S00708,Macas,Microempresarios con crédito,47,2.9,961.5,tratamiento,0,0
+S03568,Loja,Digitales jóvenes,43,2.7,577.63,control,0,0
+S03007,Macas,Socios pasivos,44,1.4,80.68,control,0,0
+S06122,Loja,Digitales jóvenes,29,1.6,819.42,tratamiento,0,1
+S05874,Machala,Microempresarios con crédito,56,10.1,3678.2,control,0,0
+S00443,Gualaceo,Socios pasivos,45,1.3,139.56,control,0,0
+S05194,Cuenca Centro,Digitales jóvenes,27,2.7,612.82,tratamiento,1,0
+S03596,Machala,Digitales jóvenes,39,4.3,3828.49,tratamiento,0,0
+S00894,Azogues,Socios pasivos,44,5.6,741.32,control,0,0
+S06382,Loja,Digitales jóvenes,36,1.7,763.62,tratamiento,0,1
+S01579,Gualaceo,Digitales jóvenes,21,2.2,1070.55,tratamiento,1,0
+S06252,Cañar,Ahorristas tradicionales,51,8.2,3812.03,control,0,1
+S05810,Loja,Socios pasivos,28,4.0,212.48,tratamiento,1,0
+S01118,Machala,Digitales jóvenes,42,1.2,695.53,tratamiento,1,0
+S02856,Machala,Digitales jóvenes,19,0.5,535.98,control,0,0
+S06366,Azogues,Digitales jóvenes,32,1.3,343.04,tratamiento,1,1
+S06245,Machala,Digitales jóvenes,25,1.9,1028.89,tratamiento,0,1
+S01583,Gualaceo,Microempresarios con crédito,41,6.9,747.56,control,0,0
+S01625,Gualaceo,Socios pasivos,32,5.1,144.55,tratamiento,0,0
+S02489,Cañar,Ahorristas tradicionales,54,7.8,34992.25,tratamiento,0,0
+S02605,Macas,Microempresarios con crédito,46,7.8,3326.92,tratamiento,1,0
+S00476,Cuenca Totoracocha,Socios pasivos,58,1.8,13.67,control,0,0
+S02779,Azogues,Digitales jóvenes,34,4.0,559.13,tratamiento,0,0
+S05431,Machala,Ahorristas tradicionales,60,5.3,9313.25,tratamiento,1,0
+S02323,Cuenca Centro,Ahorristas tradicionales,47,10.4,1728.35,tratamiento,0,0
+S01386,Cuenca Centro,Socios pasivos,47,4.5,67.85,tratamiento,0,0
+S05849,Azogues,Socios pasivos,41,3.0,49.19,tratamiento,1,0
+S02252,Cuenca Centro,Digitales jóvenes,26,2.4,280.66,control,0,0
+S04838,Macas,Digitales jóvenes,28,2.3,862.28,control,0,0
+S04823,Cuenca Totoracocha,Socios pasivos,22,1.5,654.05,tratamiento,0,0
+S02491,Cuenca Centro,Socios pasivos,56,2.4,209.75,control,0,0
+S04070,Loja,Digitales jóvenes,26,5.0,1614.59,tratamiento,0,0
+S05287,Machala,Socios pasivos,35,0.5,92.69,tratamiento,0,0
+S06117,Cuenca Centro,Socios pasivos,49,0.7,12.35,tratamiento,0,1
+S02552,Cuenca Centro,Digitales jóvenes,32,0.4,132.18,control,0,0
+S05481,Macas,Digitales jóvenes,29,4.1,1341.0,control,0,0
+S06028,Cañar,Socios pasivos,21,2.3,63.0,control,0,1
+S06043,Machala,Digitales jóvenes,31,4.5,192.36,control,0,1
+S01520,Azogues,Digitales jóvenes,22,1.8,946.19,tratamiento,1,0
+S04164,Cañar,Digitales jóvenes,30,7.2,1323.63,tratamiento,0,0
+S00511,Azogues,Digitales jóvenes,40,0.2,2450.18,control,0,0
+S04020,Machala,Ahorristas tradicionales,46,8.6,1897.45,control,0,0
+S02088,Machala,Microempresarios con crédito,39,3.5,1403.88,control,0,0
+S02584,Loja,Microempresarios con crédito,35,1.9,298.33,tratamiento,1,0
+S02388,Cañar,Digitales jóvenes,23,1.6,1062.9,control,0,0
+S04591,Gualaceo,Socios pasivos,27,8.5,208.85,tratamiento,1,0
+S05927,Machala,Ahorristas tradicionales,48,15.7,2735.98,tratamiento,0,0
+S04182,Cuenca Centro,Microempresarios con crédito,42,1.4,3140.53,tratamiento,0,0
+S01555,Loja,Digitales jóvenes,30,6.1,380.89,control,0,0
+S05381,Cuenca Centro,Ahorristas tradicionales,52,13.5,2498.61,control,0,0
+S02927,Macas,Socios pasivos,33,5.2,214.65,tratamiento,1,0
+S04250,Gualaceo,Digitales jóvenes,22,2.7,331.52,control,0,0
+S00101,Machala,Socios pasivos,19,0.5,218.91,control,0,0
+S00987,Azogues,Ahorristas tradicionales,51,12.9,18731.41,control,0,0
+S05392,Cuenca Centro,Socios pasivos,25,6.5,52.08,control,0,0
+S03942,Machala,Digitales jóvenes,24,2.5,2941.02,tratamiento,1,0
+S01344,Loja,Digitales jóvenes,23,1.7,1945.91,control,0,0
+S05683,Cuenca Totoracocha,Ahorristas tradicionales,53,5.5,10896.91,control,0,0
+S05657,Loja,Digitales jóvenes,20,1.5,451.42,tratamiento,0,0
+S04682,Machala,Digitales jóvenes,38,4.5,480.18,control,0,0
+S01922,Azogues,Microempresarios con crédito,42,2.4,467.99,tratamiento,0,0
+S03476,Azogues,Microempresarios con crédito,58,11.7,6198.91,tratamiento,1,0
+S02349,Machala,Digitales jóvenes,23,3.8,173.59,tratamiento,0,0
+S02834,Macas,Microempresarios con crédito,46,0.9,198.71,tratamiento,0,0
+S03302,Azogues,Digitales jóvenes,26,2.9,2600.16,control,0,0
+S04518,Cuenca Totoracocha,Socios pasivos,29,6.6,292.29,control,0,0
+S01164,Cuenca Totoracocha,Ahorristas tradicionales,55,18.7,6270.36,tratamiento,0,0
+S01324,Gualaceo,Microempresarios con crédito,56,7.1,3152.72,tratamiento,0,0
+S00061,Cuenca Centro,Digitales jóvenes,19,0.5,775.99,tratamiento,1,0
+S03179,Loja,Ahorristas tradicionales,47,12.4,9257.77,control,0,0
+S00108,Cuenca Centro,Socios pasivos,41,3.2,73.56,tratamiento,1,0
+S00324,Gualaceo,Microempresarios con crédito,43,3.8,3975.82,tratamiento,0,0
+S01756,Cuenca Centro,Digitales jóvenes,22,3.5,2045.27,tratamiento,0,0
+S04461,Macas,Socios pasivos,41,1.7,62.29,control,0,0
+S06165,Macas,Digitales jóvenes,26,1.5,851.73,tratamiento,0,1
+S04866,Machala,Digitales jóvenes,19,0.5,752.87,tratamiento,0,0
+S06259,Machala,Digitales jóvenes,30,2.0,483.15,tratamiento,0,1
+S04791,Cuenca Totoracocha,Digitales jóvenes,39,0.9,654.16,tratamiento,1,0
+S05686,Loja,Socios pasivos,36,6.3,21.78,tratamiento,0,0
+S03324,Machala,Digitales jóvenes,37,1.1,1457.74,control,0,0
+S02840,Cuenca Centro,Socios pasivos,30,8.0,49.63,tratamiento,1,0
+S05003,Loja,Ahorristas tradicionales,65,8.4,1349.19,tratamiento,1,0
+S05098,Machala,Ahorristas tradicionales,64,9.9,2289.93,tratamiento,0,0
+S06145,Gualaceo,Socios pasivos,46,4.7,88.0,control,0,1
+S01734,Gualaceo,Microempresarios con crédito,36,4.5,347.81,tratamiento,0,0
+S02607,Cuenca Totoracocha,Digitales jóvenes,45,2.8,6031.01,tratamiento,0,0
+S06138,Loja,Digitales jóvenes,23,3.0,1534.41,control,0,1
+S06236,Azogues,Socios pasivos,40,1.4,141.86,control,0,1
+S01428,Cuenca Totoracocha,Socios pasivos,44,4.2,678.14,tratamiento,0,0
+S00991,Cañar,Digitales jóvenes,19,0.5,118.91,control,0,0
+S00098,Machala,Socios pasivos,54,8.6,147.98,control,0,0
+S01337,Cuenca Totoracocha,Digitales jóvenes,24,0.9,4492.12,tratamiento,0,0
+S03296,Gualaceo,Digitales jóvenes,40,1.7,1016.29,tratamiento,1,0
+S04533,Azogues,Microempresarios con crédito,37,9.2,653.91,tratamiento,0,0
+S03848,Cuenca Centro,Digitales jóvenes,27,2.2,3633.77,tratamiento,1,0
+S02918,Cañar,Socios pasivos,43,2.4,288.08,tratamiento,0,0
+S03749,Azogues,Digitales jóvenes,31,2.5,425.32,tratamiento,0,0
+S05042,Machala,Socios pasivos,44,4.0,133.38,control,0,0
+S01311,Cuenca Totoracocha,Socios pasivos,44,2.1,66.54,control,0,0
+S06202,Cuenca Centro,Microempresarios con crédito,63,8.4,1412.41,control,0,1
+S02510,Cuenca Centro,Ahorristas tradicionales,36,6.7,2721.09,tratamiento,1,0
+S03284,Loja,Socios pasivos,38,4.4,725.21,tratamiento,0,0
+S06250,Cuenca Centro,Digitales jóvenes,29,2.7,622.72,control,0,1
+S00439,Cuenca Totoracocha,Digitales jóvenes,22,2.8,518.39,control,0,0
+S06367,Gualaceo,Digitales jóvenes,33,6.2,2194.16,tratamiento,0,1
+S02437,Loja,Socios pasivos,47,5.1,65.36,tratamiento,0,0
+S04255,Macas,Socios pasivos,50,0.7,206.96,tratamiento,1,0
+S00320,Azogues,Ahorristas tradicionales,76,12.2,3093.44,control,0,0
+S06022,Machala,Socios pasivos,28,1.9,48.81,tratamiento,0,1
+S05862,Cuenca Centro,Microempresarios con crédito,48,7.6,654.73,control,0,0
+S00073,Macas,Socios pasivos,26,2.2,400.05,control,0,0
+S04428,Cañar,Socios pasivos,32,2.9,30.33,control,0,0
+S06255,Cuenca Totoracocha,Microempresarios con crédito,52,3.4,246.05,tratamiento,0,1
+S06226,Cuenca Centro,Microempresarios con crédito,54,3.7,1716.02,control,0,1
+S05668,Loja,Digitales jóvenes,24,2.4,873.36,tratamiento,0,0
+S06094,Cuenca Centro,Digitales jóvenes,21,2.5,743.84,tratamiento,0,1
+S05638,Gualaceo,Digitales jóvenes,22,1.3,701.8,tratamiento,1,0
+S05660,Cuenca Centro,Socios pasivos,28,1.6,278.87,tratamiento,0,0
+S04554,Machala,Socios pasivos,42,7.0,150.46,control,0,0
+S06128,Cuenca Centro,Digitales jóvenes,19,0.5,400.99,tratamiento,0,1
+S03999,Azogues,Digitales jóvenes,33,2.8,715.0,tratamiento,1,0
+S04634,Cañar,Microempresarios con crédito,46,7.1,2375.1,tratamiento,1,0
+S06168,Azogues,Digitales jóvenes,23,2.1,477.09,tratamiento,0,1
+S03286,Cuenca Totoracocha,Microempresarios con crédito,40,2.3,6049.02,control,0,0
+S00934,Macas,Socios pasivos,27,4.3,45.93,control,0,0
+S01459,Gualaceo,Digitales jóvenes,32,1.5,7514.32,control,0,0
+S03577,Macas,Microempresarios con crédito,47,7.1,325.41,control,0,0
+S06294,Loja,Socios pasivos,48,7.1,165.38,control,0,1
+S04260,Cuenca Centro,Socios pasivos,37,3.3,212.74,tratamiento,0,0
+S03458,Machala,Ahorristas tradicionales,64,6.1,12745.73,control,0,0
+S06007,Macas,Digitales jóvenes,32,2.6,714.27,tratamiento,0,1
+S00413,Cuenca Centro,Socios pasivos,44,8.1,213.05,tratamiento,0,0
+S04262,Cañar,Microempresarios con crédito,50,6.3,2862.43,control,0,0
+S00542,Azogues,Socios pasivos,42,5.7,113.89,control,0,0
+S06264,Loja,Socios pasivos,43,2.8,80.57,control,0,1
+S04544,Cuenca Centro,Microempresarios con crédito,55,10.4,2101.77,tratamiento,0,0
+S04060,Loja,Socios pasivos,40,0.3,590.37,control,0,0
+S06009,Cuenca Centro,Socios pasivos,56,3.1,61.23,tratamiento,0,1
+S01290,Macas,Ahorristas tradicionales,44,15.9,6869.09,control,0,0
+S04918,Macas,Microempresarios con crédito,36,11.4,2047.77,tratamiento,0,0
+S03658,Gualaceo,Digitales jóvenes,21,1.0,1306.21,control,0,0
+S06314,Gualaceo,Digitales jóvenes,19,0.5,340.93,tratamiento,0,1
+S05113,Cuenca Centro,Microempresarios con crédito,66,9.7,4373.04,control,0,0
+S04076,Loja,Ahorristas tradicionales,57,17.7,3174.35,control,0,0
+S05823,Cuenca Totoracocha,Ahorristas tradicionales,65,5.3,10395.82,control,0,0
+S01529,Macas,Socios pasivos,41,4.2,84.26,control,0,0
+S01096,Cuenca Totoracocha,Digitales jóvenes,38,1.8,2182.55,control,0,0
+S03757,Cuenca Centro,Digitales jóvenes,29,4.0,761.05,control,0,0
+S05130,Cuenca Centro,Socios pasivos,25,5.9,32.43,control,0,0
+S05291,Cuenca Totoracocha,Socios pasivos,48,4.7,546.64,tratamiento,0,0
+S06241,Azogues,Ahorristas tradicionales,51,9.0,1178.01,control,0,1
+S01491,Gualaceo,Socios pasivos,32,11.9,211.15,control,0,0
+S06058,Azogues,Microempresarios con crédito,51,8.1,2256.91,control,0,1
+S05367,Cuenca Centro,Digitales jóvenes,32,2.8,826.61,control,0,0
+S06271,Macas,Digitales jóvenes,31,1.0,1015.77,tratamiento,0,1
+S06324,Cuenca Centro,Socios pasivos,34,4.5,682.36,tratamiento,0,1
+S01247,Cañar,Digitales jóvenes,28,1.1,978.56,control,0,0
+S01972,Machala,Socios pasivos,57,10.1,243.84,tratamiento,0,0
+S06134,Cañar,Socios pasivos,42,5.4,161.36,tratamiento,0,1
+S04087,Cuenca Totoracocha,Socios pasivos,31,6.2,28.81,control,0,0
+S01366,Loja,Socios pasivos,34,6.1,638.01,control,0,0
+S03735,Cuenca Totoracocha,Digitales jóvenes,31,1.0,453.38,control,0,0
+S04395,Machala,Socios pasivos,62,4.6,84.19,tratamiento,0,0
+S01885,Cuenca Centro,Ahorristas tradicionales,69,10.9,3888.07,control,0,0
+S06063,Cuenca Centro,Digitales jóvenes,29,2.4,483.61,tratamiento,0,1
+S01241,Macas,Socios pasivos,58,3.1,62.73,tratamiento,1,0
+S06221,Azogues,Microempresarios con crédito,29,6.6,4332.91,control,0,1
+S04430,Cuenca Totoracocha,Socios pasivos,49,4.9,1131.23,control,0,0
+S00375,Cuenca Centro,Socios pasivos,44,4.4,51.28,control,0,0
+S06204,Macas,Ahorristas tradicionales,55,14.4,9165.62,tratamiento,1,1
+S03236,Loja,Socios pasivos,47,2.2,417.92,control,0,0
+S04266,Cuenca Totoracocha,Microempresarios con crédito,71,8.6,1189.57,tratamiento,0,0
+S06197,Loja,Socios pasivos,42,2.6,37.24,tratamiento,0,1
+S06107,Gualaceo,Digitales jóvenes,34,0.4,3812.64,control,0,1
+S01822,Cuenca Centro,Digitales jóvenes,19,0.5,420.71,tratamiento,0,0
+S02659,Azogues,Socios pasivos,33,1.4,82.48,control,0,0
+S05235,Macas,Socios pasivos,36,3.4,198.33,control,0,0
+S05173,Cuenca Centro,Digitales jóvenes,24,1.2,293.15,control,0,0
+S02299,Cañar,Socios pasivos,37,0.5,148.4,tratamiento,1,0
+S00755,Macas,Ahorristas tradicionales,65,11.7,53731.97,control,0,0
